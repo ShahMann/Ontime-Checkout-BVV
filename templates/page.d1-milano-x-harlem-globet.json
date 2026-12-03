@@ -1,0 +1,211 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "default-page": {
+      "type": "page-template",
+      "settings": {
+        "enable_heading": false,
+        "enable_content": true,
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "slideshow_AAC7VJ": {
+      "type": "slideshow",
+      "blocks": {
+        "image_PzHTGE": {
+          "type": "image",
+          "settings": {
+            "image_desktop": "shopify://shop_images/69bd60bcd354deac7dfe8b79.webp",
+            "image_mobile": "shopify://shop_images/69bd60bcd354deac7dfe8b79.webp",
+            "heading": "HARLEM GLOBETROTTERS",
+            "description": "<p>D1 MILANO</p>",
+            "button_text": "SHOP NOW",
+            "button_aria_label": "",
+            "button_link": "shopify://products/pcbjhg",
+            "open_in_new_tab": false,
+            "make_link_full_slide": false,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#000000",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#4d71f9",
+            "button_border_color_hover": "#4d71f9",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "image_PzHTGE"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "enable_rounded_corners": true,
+        "show_arrows": true,
+        "show_pagination": true,
+        "enable_loop": true,
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "animation_speed": 0.5,
+        "animation_type": "creative",
+        "background_color": "#ffffff",
+        "pagination_color": "#ffffff",
+        "arrows_background_color": "rgba(255, 255, 255, 0.3)",
+        "enable_arrows_glass_effect": true,
+        "arrows_color": "#fff",
+        "arrows_border_color": "",
+        "arrows_background_color_hover": "#4D71F9",
+        "arrows_color_hover": "#000000",
+        "arrows_border_color_hover": "#4d71f9",
+        "container_width": "inherit",
+        "height_desktop": 100,
+        "height_mobile": 100,
+        "subtract_header_height": true,
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 20,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "richtext_6CLd7r": {
+      "type": "richtext",
+      "name": "Rich text",
+      "settings": {
+        "heading": "",
+        "subheading": "",
+        "text_content": "<p>Some teams focus on the result. Others focus on how the game is played. For the Harlem Globetrotters, how something is done has always mattered, from timing, to movement, to the way a ball is received.<br/><br/>It’s a way of thinking that D1 Milano shares. <br/><br/>D1 Milano x Harlem Globetrotters marks 100 years of doing things intentionally, in a single design object.</p>",
+        "text_alignment": "center",
+        "enable_read_more": false,
+        "read_more_text": "Show more",
+        "show_less_text": "Show less",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "products_carousel_U3B3NT": {
+      "type": "products-carousel",
+      "blocks": {
+        "product_76CYiF": {
+          "type": "product",
+          "settings": {
+            "product": "pcbjhg",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/69c132bcb16800ac35add6e5.mp4",
+            "video_mobile": "shopify://files/videos/69c132bcb16800ac35add6e5.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "product_76CYiF"
+      ],
+      "name": "Products carousel",
+      "settings": {
+        "button_style": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "richtext_rth9ti": {
+      "type": "richtext",
+      "name": "Rich text",
+      "settings": {
+        "heading": "THE COLLABORATION",
+        "subheading": "",
+        "text_content": "<p>Known as much for how they play as what they achieve, the Harlem Globetrotters have always treated basketball as a form of expression. The way a pass is made, the timing of a movement and the reaction it creates all matter as much as the outcome.</p><p>That same thinking is applied here.</p><p>The watch takes key elements from the Globetrotters and applies them directly. The original colours are kept as they are. The anniversary logo, designed by the team, is printed in relief and raised on the dial so it has a clear sense of depth. Each detail is considered and placed with intent, because to the Harlem Globetrotters and D1 Milano, style and flair matter.</p><p> American basketball heritage, translated through contemporary Italian design.</p>",
+        "text_alignment": "center",
+        "enable_read_more": false,
+        "read_more_text": "Show more",
+        "show_less_text": "Show less",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_TxRG7Y": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/69b4980a263a9e2f685583e6.webp",
+        "image_background": "#ffffff",
+        "label": "",
+        "heading": "THE WATCH",
+        "text_content": "<p>Built on D1 Milano’s Polycarbon blueprint, the watch is almost impossibly lightweight with a soft-touch finish and slim profile. Monochromatic casing, dial and detailing create a unified form, while anti-reflective glass maintains depth of tone, ensuring the dial reads clearly in different light conditions. </p><p>The special-edition 100th anniversary logo sits raised at the centre of the dial, while the hands reflect the team’s original red, white and blue palette. </p>",
+        "button_label": "EXPLORE",
+        "button_aria_label": "",
+        "button_url": "shopify://products/pcbjhg",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_3MzcPx": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/69b4991dc543a4019b1dfd16.gif",
+        "image_background": "#ffffff",
+        "label": "",
+        "heading": "THE PACKAGING",
+        "text_content": "<p>The packaging was developed specifically for the collaboration, using the Harlem Globetrotters’ visual identity as a reference point. The finish reflects the watch itself, matte and understated. </p><p>Inside is a co-branded headband, and a warranty card that provides two years of cover.</p>",
+        "button_label": "EXPLORE",
+        "button_aria_label": "",
+        "button_url": "shopify://products/pcbjhg",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "default-page",
+    "slideshow_AAC7VJ",
+    "richtext_6CLd7r",
+    "products_carousel_U3B3NT",
+    "richtext_rth9ti",
+    "image_with_text_TxRG7Y",
+    "image_with_text_3MzcPx"
+  ]
+}

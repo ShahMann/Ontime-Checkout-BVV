@@ -1,0 +1,258 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "default-page": {
+      "type": "page-template",
+      "disabled": true,
+      "settings": {
+        "enable_heading": false,
+        "enable_content": true,
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "banner_animation_scale_MdDgnm": {
+      "type": "banner-animation-scale",
+      "blocks": {
+        "full_width_UFxGFj": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "600px",
+            "mobile_image_height": "350px",
+            "media_type": "image",
+            "label": "FOSSIL x SHELBY",
+            "heading": "GRAND TOURER ",
+            "text": "<p>LIMITED EDITION</p>",
+            "button_text": "EXPLORE",
+            "button_url": "shopify://products/le1250set",
+            "button_aria": "",
+            "image_desktop": "shopify://shop_images/FSL38103_FA26_AD_109_V2_Extended.jpg",
+            "image_mobile": "shopify://shop_images/FSL38103_FA26_AD_110_V2_Extended.jpg",
+            "image_border_width": 0,
+            "image_border_indent": 10,
+            "content_alignment": "left",
+            "content_alignment_mobile": "left",
+            "block_alignment_horizontal": "flex-start",
+            "block_alignment_vertical": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_UFxGFj"
+      ],
+      "name": "Banner animation scale",
+      "settings": {
+        "enable_rounded_corners": true,
+        "section_background": "#222222",
+        "content_background": "",
+        "is_text_content_background_blur": false,
+        "text_color": "#FFFFFF",
+        "link_color": "#D33636",
+        "button_background": "#FFFFFF",
+        "button_color": "#000000",
+        "button_border": "#FFFFFF",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#FFFFFF",
+        "button_border_hover": "#FFFFFF",
+        "overlay": "rgba(0,0,0, 0.3)",
+        "image_border_color": "#FFFFFF",
+        "container_width": "1952px",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "image_with_text_F7JkQL": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/LE1250SET_9.png",
+        "image_background": "rgba(0,0,0,0)",
+        "label": "",
+        "heading": "GET IN THE DRIVER’S SEAT",
+        "text_content": "<p>Slide behind the wheel of something legendary. Inspired by the sleek curves, bold paint schemes, and technical precision of the original Shelby Cobra, this watch is more than an accessory— it’s a piece of racing heritage. Whether you’re chasing the thrill of the track or bringing power to your everyday look, this timepiece puts you firmly in control.</p>",
+        "button_label": "SHELBY",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://products/le1250set",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "banner_animation_scale_re3U4F": {
+      "type": "banner-animation-scale",
+      "blocks": {
+        "full_width_hawWgK": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "600px",
+            "mobile_image_height": "350px",
+            "media_type": "html_video",
+            "label": "",
+            "heading": "FOSSIL x SHELBY",
+            "text": "",
+            "button_text": "EXPLORE",
+            "button_url": "shopify://products/le1250set",
+            "button_aria": "",
+            "image_border_width": 0,
+            "image_border_indent": 10,
+            "html_video_desktop": "shopify://files/videos/2026_Shelby-Social_v06_1080x1920-Intro_v02.mp4",
+            "html_video_mobile": "shopify://files/videos/2026_Shelby-Social_v06_1080x1920-Intro_v02.mp4",
+            "content_alignment": "center",
+            "content_alignment_mobile": "center",
+            "block_alignment_horizontal": "center",
+            "block_alignment_vertical": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_hawWgK"
+      ],
+      "name": "Banner animation scale",
+      "settings": {
+        "enable_rounded_corners": true,
+        "section_background": "#222222",
+        "content_background": "",
+        "is_text_content_background_blur": false,
+        "text_color": "#FFFFFF",
+        "link_color": "#D33636",
+        "button_background": "#FFFFFF",
+        "button_color": "#000000",
+        "button_border": "#FFFFFF",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#FFFFFF",
+        "button_border_hover": "#FFFFFF",
+        "overlay": "rgba(0,0,0, 0.3)",
+        "image_border_color": "#FFFFFF",
+        "container_width": "1952px",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_f3PHma": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "right",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/LE1250SET_6.png",
+        "image_background": "#AC2931",
+        "label": "",
+        "heading": "THE LEGEND BEHIND THE DESIGN",
+        "text_content": "<p>Founded by racing icon Carroll Shelby, Shelby American is known for building some of the boldest performance machines on the planet. From the track-ready Cobra to the street-dominating Super Snake, Shelby vehicles are engineered for speed, precision, and attitude. Based in Las Vegas, the company continues to craft continuation Cobras and powerful upgrades for modern Mustangs, like the Shelby GT, 1000, GT-S, and even muscle trucks like the Shelby Raptor. This watch taps into that same legacy of high-performance design—made to turn heads and take control.</p>",
+        "button_label": "SHOP NOW",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://products/le1250set",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "column_image_rNnTJL": {
+      "type": "column-image",
+      "blocks": {
+        "column_image_8YkNi6": {
+          "type": "column_image",
+          "settings": {
+            "image": "shopify://shop_images/2_8674c2af-62de-434b-afbf-8c343c71d984.png",
+            "image_link": "shopify://products/le1250set"
+          }
+        },
+        "column_image_W9ixKh": {
+          "type": "column_image",
+          "settings": {
+            "image": "shopify://shop_images/4.png",
+            "image_link": "shopify://products/le1250set"
+          }
+        },
+        "column_image_T47JNg": {
+          "type": "column_image",
+          "settings": {
+            "image": "shopify://shop_images/5.png",
+            "image_link": "shopify://products/le1250set"
+          }
+        }
+      },
+      "block_order": [
+        "column_image_8YkNi6",
+        "column_image_W9ixKh",
+        "column_image_T47JNg"
+      ],
+      "name": "Column image",
+      "settings": {
+        "title": "",
+        "aspect_ratio": "portrait",
+        "container_width": "inherit",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "column_image_NhAedd": {
+      "type": "column-image",
+      "blocks": {
+        "column_image_qm6ELM": {
+          "type": "column_image",
+          "settings": {
+            "image": "shopify://shop_images/Cover_Image.png",
+            "image_link": "shopify://products/le1250set"
+          }
+        },
+        "column_image_jDCmzb": {
+          "type": "column_image",
+          "settings": {
+            "image": "shopify://shop_images/LE1250SET_onmodel.png",
+            "image_link": "shopify://products/le1250set"
+          }
+        }
+      },
+      "block_order": [
+        "column_image_qm6ELM",
+        "column_image_jDCmzb"
+      ],
+      "name": "Column image",
+      "settings": {
+        "title": "",
+        "aspect_ratio": "portrait",
+        "container_width": "inherit",
+        "offset_top_desktop": 21,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 21,
+        "offset_bottom_mobile": 0
+      }
+    }
+  },
+  "order": [
+    "default-page",
+    "banner_animation_scale_MdDgnm",
+    "image_with_text_F7JkQL",
+    "banner_animation_scale_re3U4F",
+    "image_with_text_f3PHma",
+    "column_image_rNnTJL",
+    "column_image_NhAedd"
+  ]
+}

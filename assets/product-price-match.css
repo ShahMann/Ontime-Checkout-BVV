@@ -91,16 +91,23 @@ html.price-match-is-open {
 
 .price-match__form {
   display: grid;
-  gap: 16px;
+  gap: 12px;
 }
 
 .price-match__row {
   display: grid;
-  gap: 16px;
+  gap: 12px;
 }
 
 .price-match__field {
   min-width: 0;
+}
+
+/* Compact fields: the theme default is a 56px min-height on every input */
+.price-match__form input:not([type="checkbox"]) {
+  height: 44px;
+  min-height: 44px;
+  padding: 8px 18px;
 }
 
 .price-match__field input[aria-invalid="true"],
@@ -108,8 +115,14 @@ html.price-match-is-open {
   border-color: var(--color-text-attention);
 }
 
-.price-match__textarea {
-  height: 100px;
+/* Starts at about two lines; the customer can drag it taller (up to 240px) */
+.price-match__form .price-match__textarea {
+  height: 64px;
+  min-height: 44px;
+  max-height: 240px;
+  padding: 10px 18px;
+  border-radius: 16px;
+  line-height: 1.4;
   resize: vertical;
 }
 

@@ -667,7 +667,7 @@
         "name": "Full name",
         "email": "Email",
         "phone": "Phone number",
-        "competitor_name": "Store / website name",
+        "competitor_name": "Competitor Name",
         "competitor_price": "Their price ({{ currency }})",
         "competitor_url": "Link to the product (optional)",
         "message": "Additional details (optional)",

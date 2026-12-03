@@ -1,0 +1,1433 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "mobile_app_download_qcyVxm": {
+      "type": "mobile-app-download",
+      "disabled": true,
+      "name": "Mobile Popup Banner",
+      "settings": {
+        "logo": "shopify://shop_images/logo-01.png",
+        "heading": "Get Our App",
+        "heading_color": "#191d2f",
+        "subheading": "Quicker access to your profile, orders, and more!",
+        "subheading_color": "#565c78",
+        "button_text": "Download App",
+        "button_bg": "#a36246",
+        "button_color": "#ffffff",
+        "ios_link": "https://apps.apple.com/in/app/ontime-online-shopping/id1496952000",
+        "android_link": "https://play.google.com/store/apps/details?id=com.ontime.app.prod",
+        "bg_color": "#ffffff",
+        "icon_color": "#565c78"
+      }
+    },
+    "slideshow": {
+      "type": "slideshow",
+      "blocks": {
+        "image_QTnGfh": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/SINGLES_DAY_2026_Desktop_ENG.png",
+            "image_mobile": "shopify://shop_images/SINGLES_DAY_2026_Mobile_ENG.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/singles-day-extra-11",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--bottom",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#91553d",
+            "button_border_color": "#91553d",
+            "button_text_color_hover": "#91553d",
+            "button_background_color_hover": "#ffffff",
+            "button_border_color_hover": "#91553d",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#91553d",
+            "overlay_color": ""
+          }
+        },
+        "image_C9MdEk": {
+          "type": "image",
+          "settings": {
+            "image_desktop": "shopify://shop_images/CyberWeek_30NOV_Desktop_ENG.jpg",
+            "image_mobile": "shopify://shop_images/CyberWeek_30NOV_Mobile_ENG.jpg",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/cyber-monday",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#000000",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#4d71f9",
+            "button_border_color_hover": "#4d71f9",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image_YGVK8q": {
+          "type": "image",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktopp.png",
+            "image_mobile": "shopify://shop_images/pd7add679st563nng7q5d5xwmx8k8fne.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/ontime-gifting",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#000000",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#4d71f9",
+            "button_border_color_hover": "#4d71f9",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image_VqezXj": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_ENG_31341a2a-fd19-48ac-b82b-54776c83b3c0.png",
+            "image_mobile": "shopify://shop_images/Mobile_ENG_44eae237-7e88-41a0-90ad-db93bbc251d7.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/buy-2-get-1-on-watches",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#91553d",
+            "button_border_color": "#91553d",
+            "button_text_color_hover": "#91553d",
+            "button_background_color_hover": "#ffffff",
+            "button_border_color_hover": "#91553d",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#91553d",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image_VCwyRc": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/KWT_KSA_B2G1_-_15OCT_Desktop_ENG.png",
+            "image_mobile": "shopify://shop_images/KWT_KSA_B2G1_-_15OCT_Mobile_ENG.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/buy-2-get-1-on-jewelry",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#000000",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#4d71f9",
+            "button_border_color_hover": "#4d71f9",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image-1": {
+          "type": "image",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_Alula.png",
+            "image_mobile": "shopify://shop_images/Mobile_Alula.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/alula",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--bottom",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#91553d",
+            "button_border_color": "#91553d",
+            "button_text_color_hover": "#91553d",
+            "button_background_color_hover": "#ffffff",
+            "button_border_color_hover": "#91553d",
+            "second_button_text_color": "#91553d",
+            "second_button_text_color_hover": "#91553d",
+            "overlay_color": ""
+          }
+        },
+        "image_ctBp73": {
+          "type": "image",
+          "settings": {
+            "image_desktop": "shopify://shop_images/TORRI_FESTIVAL_20SEP_Desktop_ENG.png",
+            "image_mobile": "shopify://shop_images/TORRI_FESTIVAL_20SEP_Mobile_ENG.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/torri",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#000000",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#4d71f9",
+            "button_border_color_hover": "#4d71f9",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image_QbNxkq": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_ENG_902737cd-a342-43b9-ae3e-8b144b8d6bc3.png",
+            "image_mobile": "shopify://shop_images/Mobile_ENG_82e099ff-e576-4e52-a4c1-586a0f6642a9.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "/",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#000000",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#4d71f9",
+            "button_border_color_hover": "#4d71f9",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image_qrd6Uw": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/KWT_GV_Desktop_ENG.png",
+            "image_mobile": "shopify://shop_images/KWT_GV_Mobile_ENG.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/spend-to-save-purchase-list",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "Terms & Conditions",
+            "second_button_aria_label": "Terms & Conditions",
+            "second_button_link": "shopify://pages/spend-to-save-promotion-terms",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#000000",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#000000",
+            "button_border_color_hover": "#000000",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image_kDGEjD": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Timeless_KWT_Desktop_ENG.png",
+            "image_mobile": "shopify://shop_images/Timeless_KWT_Mobile_ENG.png",
+            "heading": "",
+            "description": "",
+            "button_text": "",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/special-price",
+            "open_in_new_tab": false,
+            "make_link_full_slide": true,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--bottom",
+            "background_color": "#91553d",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#a77764",
+            "button_border_color": "#91553d",
+            "button_text_color_hover": "#91553d",
+            "button_background_color_hover": "#a77764",
+            "button_border_color_hover": "#a77764",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        },
+        "image-2": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_ENG.png",
+            "image_mobile": "shopify://shop_images/Mobile_ENG.png",
+            "heading": "Timeless Jewelry",
+            "description": "<p><strong>Let Your Elegance Bloom</strong></p>",
+            "button_text": "Explore",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/torri",
+            "open_in_new_tab": false,
+            "make_link_full_slide": false,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--bottom",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#91553d",
+            "button_border_color": "#91553d",
+            "button_text_color_hover": "#91553d",
+            "button_background_color_hover": "#ffffff",
+            "button_border_color_hover": "#91553d",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#91553d",
+            "overlay_color": "linear-gradient(180deg, rgba(163, 98, 70, 1), rgba(48, 145, 211, 0) 49%)"
+          }
+        },
+        "image_wKMFjV": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Artboard_1_copy_3-100.jpg",
+            "image_mobile": "shopify://shop_images/Artboard_1_copy.png",
+            "heading": "Gift Your Loved Ones",
+            "description": "<p>Make Them Feel Special</p>",
+            "button_text": "Buy Now",
+            "button_aria_label": "",
+            "button_link": "shopify://collections/shop-the-gift-set",
+            "open_in_new_tab": false,
+            "make_link_full_slide": false,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--bottom",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#ffffff",
+            "button_background_color": "#91553d",
+            "button_border_color": "#91553d",
+            "button_text_color_hover": "#91553d",
+            "button_background_color_hover": "#ffffff",
+            "button_border_color_hover": "#91553d",
+            "second_button_text_color": "#91553d",
+            "second_button_text_color_hover": "#91553d",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "image_QTnGfh",
+        "image_C9MdEk",
+        "image_YGVK8q",
+        "image_VqezXj",
+        "image_VCwyRc",
+        "image-1",
+        "image_ctBp73",
+        "image_QbNxkq",
+        "image_qrd6Uw",
+        "image_kDGEjD",
+        "image-2",
+        "image_wKMFjV"
+      ],
+      "settings": {
+        "enable_rounded_corners": false,
+        "show_arrows": true,
+        "show_pagination": true,
+        "enable_loop": true,
+        "enable_autoplay": false,
+        "autoplay_speed": 5,
+        "animation_speed": 1.2,
+        "animation_type": "slide",
+        "background_color": "rgba(0,0,0,0)",
+        "pagination_color": "#ffffff",
+        "arrows_background_color": "rgba(255, 255, 255, 0.3)",
+        "enable_arrows_glass_effect": true,
+        "arrows_color": "#ffffff",
+        "arrows_border_color": "",
+        "arrows_background_color_hover": "#4D71F9",
+        "arrows_color_hover": "#000000",
+        "arrows_border_color_hover": "#757575",
+        "container_width": "100%",
+        "height_desktop": 100,
+        "height_mobile": 100,
+        "subtract_header_height": false,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "1762328896a019b12a": {
+      "type": "apps",
+      "blocks": {
+        "ontime_count_down_timer_3cW6VH": {
+          "type": "shopify://apps/ontime/blocks/count-down-timer/81efda6f-3d78-4fa3-869b-054d700b30ed",
+          "disabled": true,
+          "settings": {}
+        },
+        "gsc_countdown_timer_countdown_aPAbcB": {
+          "type": "shopify://apps/gsc-countdown-timer/blocks/countdown/58dc5b1b-43d2-4209-b1f3-52aff31643ed",
+          "settings": {
+            "widget_id": "GSC-LARGE-szwgOzrnjlep"
+          }
+        }
+      },
+      "block_order": [
+        "ontime_count_down_timer_3cW6VH",
+        "gsc_countdown_timer_countdown_aPAbcB"
+      ],
+      "settings": {
+        "container_width": "inherit",
+        "offset_top_desktop": 10,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 10,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "featured_collection_FhPKCW": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "collection": "cyber-monday",
+        "image": "shopify://shop_images/1200x1200_ENG_2x_388baf63-7aa5-4157-b15c-ebc437c18b8c.png",
+        "image_size": "square",
+        "products_per_row": "2",
+        "products_to_show": 6,
+        "image_overlay": "",
+        "image_text": "#ffffff",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "featured_collection_pf67ka": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "collection": "personalize",
+        "image": "shopify://shop_images/pomelli_photoshoot_image_1_1_1201_6.png",
+        "image_size": "natural",
+        "products_per_row": "2",
+        "products_to_show": 6,
+        "image_overlay": "",
+        "image_text": "#ffffff",
+        "container_width": "inherit",
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 20,
+        "offset_top_mobile": 15,
+        "offset_bottom_mobile": 15
+      }
+    },
+    "collection_list_8F6V7N": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_kBDJME": {
+          "type": "collection",
+          "settings": {
+            "collection": "cyber-monday",
+            "image": "shopify://shop_images/1200x1200_ENG_2x_d0fdcdba-6bc5-43b1-97b9-8935c4361c00.png"
+          }
+        },
+        "collection_UR8HGf": {
+          "type": "collection",
+          "settings": {
+            "collection": "aigner-sale",
+            "image": "shopify://shop_images/pd7b0yf0n3xcv7pmm3yjs1wqa18jq7ks.png"
+          }
+        }
+      },
+      "block_order": [
+        "collection_kBDJME",
+        "collection_UR8HGf"
+      ],
+      "disabled": true,
+      "name": "Collection list",
+      "settings": {
+        "heading": "HOT DEALS",
+        "text_alignment": "center",
+        "aspect_ratio": "square",
+        "cards_per_row": "2",
+        "enable_rounded_cards": true,
+        "overlay_color": "",
+        "image_text": "#fff",
+        "container_width": "inherit",
+        "offset_top_desktop": 5,
+        "offset_bottom_desktop": 5,
+        "offset_top_mobile": 5,
+        "offset_bottom_mobile": 5
+      }
+    },
+    "collection_list_PnXzgc": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_NNVx9t": {
+          "type": "collection",
+          "settings": {
+            "collection": "fossil",
+            "image": "shopify://shop_images/FOSSSIL_f59cd93f-c8d2-4ffa-83f7-828d7df409cd.png"
+          }
+        },
+        "collection_iDm8Am": {
+          "type": "collection",
+          "settings": {
+            "collection": "dkny",
+            "image": "shopify://shop_images/DKNY_dfb1b4f5-51cf-4f4d-a8bd-b09dc671329d.png"
+          }
+        },
+        "collection_cjzFLf": {
+          "type": "collection",
+          "settings": {
+            "collection": "d1-milano-sale",
+            "image": "shopify://shop_images/D1.png"
+          }
+        }
+      },
+      "block_order": [
+        "collection_NNVx9t",
+        "collection_iDm8Am",
+        "collection_cjzFLf"
+      ],
+      "disabled": true,
+      "name": "Collection list",
+      "settings": {
+        "heading": "",
+        "text_alignment": "center",
+        "aspect_ratio": "square",
+        "cards_per_row": "3",
+        "enable_rounded_cards": true,
+        "overlay_color": "",
+        "image_text": "#fff",
+        "container_width": "1952px",
+        "offset_top_desktop": 5,
+        "offset_bottom_desktop": 5,
+        "offset_top_mobile": 5,
+        "offset_bottom_mobile": 5
+      }
+    },
+    "collection_list_mN3RFr": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_Hhf7cA": {
+          "type": "collection",
+          "settings": {
+            "collection": "buy-2-get-1-on-watches",
+            "image": "shopify://shop_images/pd77s00cg748v2mr8d7c6nms8h8j3yph.png"
+          }
+        },
+        "collection_PUdWbH": {
+          "type": "collection",
+          "settings": {
+            "collection": "b2g1-jewelry-sale",
+            "image": "shopify://shop_images/pd751z0t03hwvqa016f594d4eh8j2jjz.png"
+          }
+        }
+      },
+      "block_order": [
+        "collection_Hhf7cA",
+        "collection_PUdWbH"
+      ],
+      "disabled": true,
+      "name": "Collection list",
+      "settings": {
+        "heading": "",
+        "text_alignment": "center",
+        "aspect_ratio": "square",
+        "cards_per_row": "2",
+        "enable_rounded_cards": true,
+        "overlay_color": "",
+        "image_text": "#fff",
+        "container_width": "inherit",
+        "offset_top_desktop": 5,
+        "offset_bottom_desktop": 5,
+        "offset_top_mobile": 5,
+        "offset_bottom_mobile": 5
+      }
+    },
+    "collection_list_VmxFfP": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_zACDYQ": {
+          "type": "collection",
+          "settings": {
+            "collection": "roberto-cavalli",
+            "image": "shopify://shop_images/KWT_ROBERTO_J.png"
+          }
+        },
+        "collection_CKJxJV": {
+          "type": "collection",
+          "settings": {
+            "collection": "dici-jewelry-sale",
+            "image": "shopify://shop_images/KWT_DICI_J.png"
+          }
+        },
+        "collection_VdCkqN": {
+          "type": "collection",
+          "settings": {
+            "collection": "cerruti-1881-jewelry-sale",
+            "image": "shopify://shop_images/pd7c0hc7e99xm5dss1fn5a5nv98j2762.png"
+          }
+        }
+      },
+      "block_order": [
+        "collection_zACDYQ",
+        "collection_CKJxJV",
+        "collection_VdCkqN"
+      ],
+      "disabled": true,
+      "name": "Collection list",
+      "settings": {
+        "heading": "",
+        "text_alignment": "center",
+        "aspect_ratio": "square",
+        "cards_per_row": "3",
+        "enable_rounded_cards": true,
+        "overlay_color": "",
+        "image_text": "#fff",
+        "container_width": "1952px",
+        "offset_top_desktop": 5,
+        "offset_bottom_desktop": 5,
+        "offset_top_mobile": 5,
+        "offset_bottom_mobile": 5
+      }
+    },
+    "products_carousel_fWN98p": {
+      "type": "products-carousel",
+      "blocks": {
+        "product_gND7RA": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "le1250set",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/Unboxing.mp4",
+            "video_mobile": "shopify://files/videos/Unboxing.mp4"
+          }
+        },
+        "product_a4tykJ": {
+          "type": "product",
+          "settings": {
+            "product": "le1250set",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/2026_Shelby-Social_v06_1080x1920-Intro_v02.mp4",
+            "video_mobile": "shopify://files/videos/2026_Shelby-Social_v06_1080x1920-Intro_v02.mp4"
+          }
+        },
+        "product_EfRg8w": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "pewga0090005-set",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/Pol_26_61_Batwing Launch_ONTIME_KSA_1152x1280px.mp4",
+            "video_mobile": "shopify://files/videos/Pol_26_61_Batwing Launch_ONTIME_KSA_1152x1280px.mp4"
+          }
+        },
+        "product_aRn9Ka": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "pewga0090006-set",
+            "show_variant": true,
+            "video_desktop": "shopify://files/videos/Pol_26_61_Batwing Launch_ONTIME_KSA_1152x1280px.mp4",
+            "video_mobile": "shopify://files/videos/Pol_26_61_Batwing Launch_ONTIME_KSA_1152x1280px.mp4"
+          }
+        },
+        "product_dYkraD": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "cvruss",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/CVRUSS.mp4",
+            "video_mobile": "shopify://files/videos/CVRUSS.mp4"
+          }
+        },
+        "product_BFHd6Q": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "pcbjhg",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/Harlem.mp4",
+            "video_mobile": "shopify://files/videos/Harlem.mp4",
+            "image_desktop": "shopify://shop_images/Harlem_1.png",
+            "image_mobile": "shopify://shop_images/Harlem_1.png"
+          }
+        },
+        "product_xXXBhR": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "pcbutp3",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/Video Project 2.mp4",
+            "video_mobile": "shopify://files/videos/Video Project 2.mp4",
+            "image_desktop": "shopify://shop_images/Tonester_5.jpg",
+            "image_mobile": "shopify://shop_images/Tonester_5.jpg"
+          }
+        },
+        "product_atckRd": {
+          "type": "product",
+          "disabled": true,
+          "settings": {
+            "product": "idbj01",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/GIUGIARO.mp4",
+            "video_mobile": "shopify://files/videos/GIUGIARO.mp4",
+            "image_desktop": "shopify://shop_images/stillife_giugiaro.jpg",
+            "image_mobile": "shopify://shop_images/stillife_giugiaro.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "product_gND7RA",
+        "product_a4tykJ",
+        "product_EfRg8w",
+        "product_aRn9Ka",
+        "product_dYkraD",
+        "product_BFHd6Q",
+        "product_xXXBhR",
+        "product_atckRd"
+      ],
+      "disabled": true,
+      "name": "Products carousel",
+      "settings": {
+        "button_style": "secondary-border",
+        "container_width": "1432px",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "featured_collection_nP73nM": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "collection": "buy-one-get-one-free",
+        "image": "shopify://shop_images/pd71dm65rmgf9tkdyz0qdhp91x8k8ber.png",
+        "image_size": "square",
+        "products_per_row": "2",
+        "products_to_show": 6,
+        "image_overlay": "",
+        "image_text": "#ffffff",
+        "container_width": "1432px",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "banner_animation_scale_6JL8Yn": {
+      "type": "banner-animation-scale",
+      "blocks": {
+        "full_width_bQzBEt": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "600px",
+            "mobile_image_height": "350px",
+            "media_type": "image",
+            "label": "",
+            "heading": "Discover TORRI",
+            "text": "<p><br/>Inspired by Simplicity. Defined by Luxury</p>",
+            "button_text": "LEARN MORE",
+            "button_url": "shopify://collections/torri",
+            "button_aria": "",
+            "image_desktop": "shopify://shop_images/rawa-pd72c7zzwe3fc96gv9pxfvawk58ad3qq.png",
+            "image_mobile": "shopify://shop_images/image-pd71sfc7dbrtgv02yjcxazq9bx8adw3k.png",
+            "image_border_width": 0,
+            "image_border_indent": 10,
+            "external_video_url_desktop": "",
+            "external_video_url_mobile": "",
+            "content_alignment": "right",
+            "content_alignment_mobile": "center",
+            "block_alignment_horizontal": "flex-end",
+            "block_alignment_vertical": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_bQzBEt"
+      ],
+      "name": "Banner animation scale",
+      "settings": {
+        "enable_rounded_corners": true,
+        "section_background": "#222222",
+        "content_background": "",
+        "is_text_content_background_blur": false,
+        "text_color": "#ffffff",
+        "link_color": "#d33636",
+        "button_background": "#ffffff",
+        "button_color": "#000000",
+        "button_border": "#ffffff",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#ffffff",
+        "button_border_hover": "#ffffff",
+        "overlay": "rgba(0,0,0, 0.3)",
+        "image_border_color": "#ffffff",
+        "container_width": "1952px",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "featured_collection_HCLqnW": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "collection": "new-products-in",
+        "image": "shopify://shop_images/new_in_p.png",
+        "image_size": "square",
+        "products_per_row": "2",
+        "products_to_show": 4,
+        "image_overlay": "",
+        "image_text": "#ffffff",
+        "container_width": "inherit",
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 20,
+        "offset_top_mobile": 15,
+        "offset_bottom_mobile": 15
+      }
+    },
+    "featured_collection_rhtz7k": {
+      "type": "featured-collection",
+      "name": "Featured collection",
+      "settings": {
+        "collection": "roberto-cavalli-jewelry",
+        "image": "shopify://shop_images/RVNL01083200_1080x1350px.jpg",
+        "image_size": "square",
+        "products_per_row": "2",
+        "products_to_show": 4,
+        "image_overlay": "",
+        "image_text": "#ffffff",
+        "container_width": "inherit",
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 20,
+        "offset_top_mobile": 15,
+        "offset_bottom_mobile": 15
+      }
+    },
+    "banner_animation_scale_ETGqmA": {
+      "type": "banner-animation-scale",
+      "blocks": {
+        "full_width_eCr8ik": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "600px",
+            "mobile_image_height": "350px",
+            "media_type": "image",
+            "label": "",
+            "heading": "Free Speaker with Every Police Purchase Over 100 KD",
+            "text": "",
+            "button_text": "Experience bold style and premium sound.",
+            "button_url": "shopify://collections/police",
+            "button_aria": "",
+            "image_desktop": "shopify://shop_images/image-pd70chyhd9hc3pe5jvem5arhv98bs89k.png",
+            "image_mobile": "shopify://shop_images/image-pd71xmpfx6wefes9rfe42ym2sx8bsrst.png",
+            "image_border_width": 0,
+            "image_border_indent": 10,
+            "external_video_url_desktop": "",
+            "external_video_url_mobile": "",
+            "content_alignment": "left",
+            "content_alignment_mobile": "left",
+            "block_alignment_horizontal": "flex-start",
+            "block_alignment_vertical": "flex-end"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_eCr8ik"
+      ],
+      "disabled": true,
+      "name": "Banner animation scale",
+      "settings": {
+        "enable_rounded_corners": true,
+        "section_background": "#222222",
+        "content_background": "",
+        "is_text_content_background_blur": false,
+        "text_color": "#ffffff",
+        "link_color": "#d33636",
+        "button_background": "#ffffff",
+        "button_color": "#000000",
+        "button_border": "#ffffff",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#ffffff",
+        "button_border_hover": "#ffffff",
+        "overlay": "rgba(0,0,0, 0.3)",
+        "image_border_color": "#ffffff",
+        "container_width": "1952px",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "lookbook_zQqwP8": {
+      "type": "lookbook",
+      "blocks": {
+        "products_look_MBTV4h": {
+          "type": "products_look",
+          "settings": {
+            "products_set_image": "shopify://shop_images/image-pd7b1bzh9w4z65drjb9h3eq39x83emga.png",
+            "hotspot_color": "#c42026",
+            "products_set_heading": "",
+            "button_label": "SHOP THE LOOK",
+            "product_1": "alu011er02gl",
+            "point_position_top_1": 17,
+            "point_position_left_1": 53,
+            "product_2": "alu011rg02gl6",
+            "point_position_top_2": 57,
+            "point_position_left_2": 73,
+            "product_3": "alu011bg02gl14",
+            "point_position_top_3": 83,
+            "point_position_left_3": 44,
+            "product_4": "",
+            "point_position_top_4": 0,
+            "point_position_left_4": 0,
+            "product_5": "",
+            "point_position_top_5": 0,
+            "point_position_left_5": 0
+          }
+        },
+        "products_look_CYY7Hd": {
+          "type": "products_look",
+          "settings": {
+            "products_set_image": "shopify://shop_images/image-pd7fc4gwf6afdj3vp76wy6pg3d83eh3b_1.png",
+            "hotspot_color": "#c42026",
+            "products_set_heading": "",
+            "button_label": "SHOP THE LOOK",
+            "product_1": "tod019er02gl",
+            "point_position_top_1": 6,
+            "point_position_left_1": 62,
+            "product_2": "tod019rg02gl-6",
+            "point_position_top_2": 43,
+            "point_position_left_2": 39,
+            "product_3": "tod019br02gl",
+            "point_position_top_3": 77,
+            "point_position_left_3": 49,
+            "product_4": "",
+            "point_position_top_4": 0,
+            "point_position_left_4": 0,
+            "product_5": "",
+            "point_position_top_5": 0,
+            "point_position_left_5": 0
+          }
+        },
+        "products_look_iCqjxa": {
+          "type": "products_look",
+          "settings": {
+            "products_set_image": "shopify://shop_images/rawa-pd75srkvqx5x8jddkwx38cvdhd7wfq1x.jpg",
+            "hotspot_color": "#de7344",
+            "products_set_heading": "",
+            "button_label": "SHOP THE LOOK",
+            "product_1": "women-nua-necklace",
+            "point_position_top_1": 65,
+            "point_position_left_1": 66,
+            "product_2": "women-nua-ring",
+            "point_position_top_2": 65,
+            "point_position_left_2": 37,
+            "product_3": "women-nua-earring",
+            "point_position_top_3": 10,
+            "point_position_left_3": 58,
+            "product_4": "",
+            "point_position_top_4": 35,
+            "point_position_left_4": 60,
+            "product_5": "",
+            "point_position_top_5": 70,
+            "point_position_left_5": 50
+          }
+        },
+        "products_look_UgPPz9": {
+          "type": "products_look",
+          "settings": {
+            "products_set_image": "shopify://shop_images/image-pd76wshmks78efqah0a3ndf8d183e1qq.png",
+            "hotspot_color": "#d97042",
+            "products_set_heading": "",
+            "button_label": "SHOP THE LOOK",
+            "product_1": "women-hexora-necklace",
+            "point_position_top_1": 62,
+            "point_position_left_1": 39,
+            "product_2": "women-gold-hex-bracelet",
+            "point_position_top_2": 75,
+            "point_position_left_2": 52,
+            "product_3": "alu015er01sl",
+            "point_position_top_3": 16,
+            "point_position_left_3": 50,
+            "product_4": "women-hexora-ring",
+            "point_position_top_4": 60,
+            "point_position_left_4": 72,
+            "product_5": "",
+            "point_position_top_5": 70,
+            "point_position_left_5": 50
+          }
+        }
+      },
+      "block_order": [
+        "products_look_MBTV4h",
+        "products_look_CYY7Hd",
+        "products_look_iCqjxa",
+        "products_look_UgPPz9"
+      ],
+      "name": "Lookbook",
+      "settings": {
+        "title": "SHOP THE LOOK",
+        "image_position": "left",
+        "is_point_animated": true,
+        "image_background": "#535353",
+        "color_slider_arrow_background": "#ffffff",
+        "color_slider_arrow_icon": "#000000",
+        "color_slider_arrow_background_hover": "#000000",
+        "color_slider_arrow_icon_hover": "#ffffff",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 49,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "richtext_bHDMKm": {
+      "type": "richtext",
+      "name": "Rich text",
+      "settings": {
+        "heading": "Personalize Your Watch & Engrave Your Name",
+        "subheading": "",
+        "text_content": "",
+        "text_alignment": "center",
+        "enable_read_more": false,
+        "read_more_text": "Show more",
+        "show_less_text": "Show less",
+        "enable_button": false,
+        "button_text": "Shop Now",
+        "button_url": "",
+        "button_style": "primary",
+        "container_width": "inherit",
+        "offset_top_desktop": 15,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 9,
+        "offset_bottom_mobile": 9
+      }
+    },
+    "featured_product_nCDeWc": {
+      "type": "featured-product",
+      "blocks": {
+        "badges_kbU3PX": {
+          "type": "badges",
+          "settings": {
+            "position": "third_column",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "title_ywLjgM": {
+          "type": "title",
+          "settings": {
+            "position": "first_column",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "vendor_cGVyCJ": {
+          "type": "vendor",
+          "settings": {
+            "position": "first_column",
+            "show_sku": true,
+            "sku_text": "Art: {SKU}",
+            "show_vendor": true,
+            "make_vendor_link": true,
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "options_GAkyfr": {
+          "type": "options",
+          "settings": {
+            "variant_picker": "radio",
+            "position": "first_column",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "price_CVLPRU": {
+          "type": "price",
+          "settings": {
+            "position": "third_column",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "quantity_gW4wAi": {
+          "type": "quantity",
+          "disabled": true,
+          "settings": {
+            "position": "third_column",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "zepto_product_personalizer_product_personalizer_page_6Mn7DL": {
+          "type": "shopify://apps/zepto-product-personalizer/blocks/product_personalizer_page/7411210d-7b32-4c09-9455-e129e3be4729",
+          "settings": {
+            "product": "{{section.settings.product}}"
+          }
+        },
+        "add_to_cart_KL3rMD": {
+          "type": "add_to_cart",
+          "disabled": true,
+          "settings": {
+            "position": "third_column",
+            "button_type": "secondary",
+            "button_buy_it_type": "secondary-border",
+            "show_additional_buttons": false,
+            "show_gift_card_recipient": true,
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "badge_images_J7t3CM": {
+          "type": "badge_images",
+          "settings": {
+            "position": "third_column",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "drawers_UrUayh": {
+          "type": "drawers",
+          "disabled": true,
+          "settings": {
+            "position": "third_column",
+            "show_description": true,
+            "description_toggle_text": "Description",
+            "description_drawer_title": "Description",
+            "drawer_page_1": "",
+            "drawer_toggle_text_1": "Drawer 1",
+            "drawer_title_1": "Drawer 1",
+            "drawer_page_2": "",
+            "drawer_toggle_text_2": "Drawer 2",
+            "drawer_title_2": "Drawer 2",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        },
+        "complementary_ed8FQb": {
+          "type": "complementary",
+          "disabled": true,
+          "settings": {
+            "position": "first_column",
+            "heading": "You May Also Like",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
+          }
+        }
+      },
+      "block_order": [
+        "badges_kbU3PX",
+        "title_ywLjgM",
+        "vendor_cGVyCJ",
+        "options_GAkyfr",
+        "price_CVLPRU",
+        "quantity_gW4wAi",
+        "zepto_product_personalizer_product_personalizer_page_6Mn7DL",
+        "add_to_cart_KL3rMD",
+        "badge_images_J7t3CM",
+        "drawers_UrUayh",
+        "complementary_ed8FQb"
+      ],
+      "name": "Featured product",
+      "settings": {
+        "product": "men-luciano-silver-watch",
+        "is_zoom_enabled": true,
+        "show_arrows_mobile": true,
+        "media_layout": "carousel",
+        "thumbnails_position": "bottom",
+        "media_height": "full_size",
+        "stacked_smooth_scroll": true,
+        "is_enable_media_scroller": false,
+        "product_layout": "two_columns",
+        "show_taxes_included": true,
+        "show_pay_installments": true,
+        "show_size_guide": true,
+        "size_guide_button_text": "Size guide",
+        "size_guide_drawer_title": "Size guide",
+        "size_guide_tab_general_name": "Dimensions",
+        "size_guide_tab_model_name": "Model parameters",
+        "ui_button_color": "#000000",
+        "ui_button_background_color": "#ffffff",
+        "ui_button_border_color": "#e9e9e9",
+        "container_width": "1432px",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 9,
+        "offset_bottom_mobile": 9
+      }
+    },
+    "richtext_FHLYK6": {
+      "type": "richtext",
+      "custom_css": [
+        "h2 {margin: 0;}"
+      ],
+      "name": "Rich text",
+      "settings": {
+        "heading": "SHOP OUR INSTAGRAM",
+        "subheading": "",
+        "text_content": "",
+        "text_alignment": "center",
+        "enable_read_more": false,
+        "read_more_text": "",
+        "show_less_text": "",
+        "enable_button": false,
+        "button_text": "Shop Now",
+        "button_url": "",
+        "button_style": "primary",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 27,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "179499300950014fbd": {
+      "type": "apps",
+      "blocks": {
+        "instafeed_app_block_hne4dA": {
+          "type": "shopify://apps/instafeed/blocks/app-block/c447db20-095d-4a10-9725-b5977662c9d5",
+          "settings": {
+            "title": "",
+            "title_color": "",
+            "title_size_v2": 0,
+            "alignment": "center",
+            "instafeed_margin_top": 0,
+            "instafeed_margin_bottom": 0,
+            "instafeed_margin_sides": 0,
+            "show_instagram_link": false,
+            "link_alignment": "left",
+            "link_color": "#000000",
+            "background_color": "",
+            "feed_id": "",
+            "html_area": ""
+          }
+        }
+      },
+      "block_order": [
+        "instafeed_app_block_hne4dA"
+      ],
+      "custom_css": [],
+      "settings": {
+        "container_width": "inherit",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "custom_liquid_wkyUyp": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "a {display: flex; align-items: center; gap: 10px; width: max-content; margin: 0 auto;}",
+        "svg {width: 20px; height: 20px; color: #fff; fill: #fff;}",
+        "a:hover svg path {fill: #a36246;}"
+      ],
+      "name": "Custom liquid",
+      "settings": {
+        "custom_liquid": "<div class=\"center\"><a href=\"https://www.instagram.com/ontime.me/\" class=\"button button--secondary-border\"> {%- render 'icons-social', icon: \"instagram\" -%} FOLLOW US ON INSTAGRAM</a></div>",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "recently_viewed_TeCRCL": {
+      "type": "recently-viewed",
+      "name": "Recently viewed",
+      "settings": {
+        "heading": "Recently viewed",
+        "products_to_show": 4,
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "mobile_app_download_qcyVxm",
+    "slideshow",
+    "1762328896a019b12a",
+    "featured_collection_FhPKCW",
+    "featured_collection_pf67ka",
+    "collection_list_8F6V7N",
+    "collection_list_PnXzgc",
+    "collection_list_mN3RFr",
+    "collection_list_VmxFfP",
+    "products_carousel_fWN98p",
+    "featured_collection_nP73nM",
+    "banner_animation_scale_6JL8Yn",
+    "featured_collection_HCLqnW",
+    "featured_collection_rhtz7k",
+    "banner_animation_scale_ETGqmA",
+    "lookbook_zQqwP8",
+    "richtext_bHDMKm",
+    "featured_product_nCDeWc",
+    "richtext_FHLYK6",
+    "179499300950014fbd",
+    "custom_liquid_wkyUyp",
+    "recently_viewed_TeCRCL"
+  ]
+}

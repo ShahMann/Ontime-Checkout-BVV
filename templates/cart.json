@@ -11,6 +11,15 @@
   "sections": {
     "1762417121c7675b6c": {
       "type": "apps",
+      "blocks": {
+        "essential_upsell_frequently_bought_together_app_block_KRkNM6": {
+          "type": "shopify://apps/essential-upsell/blocks/frequently-bought-together-app-block/50627fd9-24fd-4250-8614-accc12826d80",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "essential_upsell_frequently_bought_together_app_block_KRkNM6"
+      ],
       "settings": {
         "container_width": "inherit",
         "offset_top_desktop": 40,

@@ -1,0 +1,211 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "default-page": {
+      "type": "page-template",
+      "settings": {
+        "enable_heading": false,
+        "enable_content": true,
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "slideshow_MM6e48": {
+      "type": "slideshow",
+      "blocks": {
+        "image_T3wX7q": {
+          "type": "image",
+          "settings": {
+            "image_desktop": "shopify://shop_images/69e236548309258666152df8_9398f303-c1a1-493d-8d21-99da54ea4b3f.webp",
+            "image_mobile": "shopify://shop_images/69e236548309258666152df8_9398f303-c1a1-493d-8d21-99da54ea4b3f.webp",
+            "heading": "GIUGIARO DESIGN",
+            "description": "<p>D1 MILANO</p>",
+            "button_text": "SHOP NOW",
+            "button_aria_label": "",
+            "button_link": "shopify://products/idbj01",
+            "open_in_new_tab": false,
+            "make_link_full_slide": false,
+            "second_button_text": "",
+            "second_button_aria_label": "",
+            "second_button_link": "/",
+            "second_open_in_new_tab": false,
+            "text_alignment_inside_block": "left",
+            "content_alignment": "slideshow__slide-content--left",
+            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "background_color": "#757575",
+            "background_content": "",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
+            "button_text_color": "#000000",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
+            "button_text_color_hover": "#000000",
+            "button_background_color_hover": "#4d71f9",
+            "button_border_color_hover": "#4d71f9",
+            "second_button_text_color": "#ffffff",
+            "second_button_text_color_hover": "#000000",
+            "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
+          }
+        }
+      },
+      "block_order": [
+        "image_T3wX7q"
+      ],
+      "name": "Slideshow",
+      "settings": {
+        "enable_rounded_corners": true,
+        "show_arrows": true,
+        "show_pagination": true,
+        "enable_loop": true,
+        "enable_autoplay": true,
+        "autoplay_speed": 5,
+        "animation_speed": 0.5,
+        "animation_type": "creative",
+        "background_color": "#ffffff",
+        "pagination_color": "#ffffff",
+        "arrows_background_color": "rgba(255, 255, 255, 0.3)",
+        "enable_arrows_glass_effect": true,
+        "arrows_color": "#fff",
+        "arrows_border_color": "",
+        "arrows_background_color_hover": "#4D71F9",
+        "arrows_color_hover": "#000000",
+        "arrows_border_color_hover": "#4d71f9",
+        "container_width": "inherit",
+        "height_desktop": 100,
+        "height_mobile": 100,
+        "subtract_header_height": true,
+        "offset_top_desktop": 20,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 20,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "richtext_nX3dw4": {
+      "type": "richtext",
+      "name": "Rich text",
+      "settings": {
+        "heading": "",
+        "subheading": "",
+        "text_content": "<p>A collaboration between two Italian design houses.</p><p> <strong>D1 Milano</strong> and <strong>Giugiaro Design</strong> are brought together by a shared approach to form, where structure, precision and control define the outcome. Giugiaro Design’s legacy in automotive and industrial design has long been shaped by speed, engineering and visual clarity. Here, that thinking is applied to watchmaking.</p>",
+        "text_alignment": "center",
+        "enable_read_more": false,
+        "read_more_text": "Show more",
+        "show_less_text": "Show less",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "products_carousel_fwxD77": {
+      "type": "products-carousel",
+      "blocks": {
+        "product_DHYmb7": {
+          "type": "product",
+          "settings": {
+            "product": "idbj01",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/69e3f26e09ef75f1282b2f54.mp4",
+            "video_mobile": "shopify://files/videos/69e3f26e09ef75f1282b2f54.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "product_DHYmb7"
+      ],
+      "name": "Products carousel",
+      "settings": {
+        "button_style": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "richtext_EUiyjC": {
+      "type": "richtext",
+      "name": "Rich text",
+      "settings": {
+        "heading": "THE COLLABORATION",
+        "subheading": "",
+        "text_content": "<p>In automotive design, form is never arbitrary. Shapes and surfaces are used to control light, define movement and guide how an object is seen. Those principles are applied here, and translated into a watch that adopts the same underlying logic. Structure comes first. Every element is carefully considered.<br/></p><p> The case defines the design. Its asymmetrical form is built through irregular polished facets set against brushed surfaces. These surfaces shift as light moves across them, creating a piece that feels dynamic without complexity.</p>",
+        "text_alignment": "center",
+        "enable_read_more": false,
+        "read_more_text": "Show more",
+        "show_less_text": "Show less",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_cFLNDK": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/69d8e83648ee402fcd500c2b.webp",
+        "image_background": "#ffffff",
+        "label": "",
+        "heading": "THE WATCH",
+        "text_content": "<p>The dial adds a technical element. An inner ring features 120 micro-teeth, with two markings for each second. This creates a precise, mechanical rhythm across the surface. Red accents on the hands provide a clear point of contrast, a recognisable detail within Giugiaro Design’s visual language.The watch maintains a slim profile, measuring 40mm in diameter and 7mm in thickness. The crown is positioned at 4 o’clock to improve ergonomics while contributing to the overall balance of the case. A Milanese mesh bracelet completes it.<br/><br/></p>",
+        "button_label": "EXPLORE",
+        "button_aria_label": "",
+        "button_url": "shopify://products/idbj01",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_KRXka8": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/69d8e8f0faa6a1e1a4fee42d.gif",
+        "image_background": "#ffffff",
+        "label": "",
+        "heading": "THE FINISHING TOUCHES",
+        "text_content": "<p>The design is kept largely monochromatic, allowing the focus to remain on form. A restrained palette works alongside the contrast of polished and brushed finishes.<br/><br/>The caseback is engraved with the Giugiaro Design logo, marking the collaboration and anchoring it within a wider design lineage. The packaging, developed by Italdesign, houses the project.<br/></p>",
+        "button_label": "EXPLORE",
+        "button_aria_label": "",
+        "button_url": "shopify://products/idbj01",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "default-page",
+    "slideshow_MM6e48",
+    "richtext_nX3dw4",
+    "products_carousel_fwxD77",
+    "richtext_EUiyjC",
+    "image_with_text_cFLNDK",
+    "image_with_text_KRXka8"
+  ]
+}

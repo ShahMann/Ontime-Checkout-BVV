@@ -1,0 +1,128 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "default-page": {
+      "type": "page-template",
+      "disabled": true,
+      "settings": {
+        "enable_heading": false,
+        "enable_content": true,
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "richtext_V7Bcwb": {
+      "type": "richtext",
+      "name": "Rich text",
+      "settings": {
+        "heading": "ONTIME X COLLABORTIONS",
+        "subheading": "Discover our exclusive watch collaborations, where timeless craftsmanship meets creative partnerships. Explore limited-edition timepieces designed in collaboration with renowned brands, artists, and creators, combining distinctive design, premium quality, and lasting style.",
+        "text_content": "",
+        "text_alignment": "center",
+        "enable_read_more": false,
+        "read_more_text": "Show more",
+        "show_less_text": "Show less",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "products_carousel_YppX6m": {
+      "type": "products-carousel",
+      "blocks": {
+        "product_VjTqFT": {
+          "type": "product",
+          "settings": {
+            "product": "cvruss",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/CVRUSS.mp4",
+            "video_mobile": "shopify://files/videos/CVRUSS.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "product_VjTqFT"
+      ],
+      "name": "Products carousel",
+      "settings": {
+        "button_style": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "products_carousel_j97gP3": {
+      "type": "products-carousel",
+      "blocks": {
+        "product_UNpRJb": {
+          "type": "product",
+          "settings": {
+            "product": "idbj01",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/69e3f26e09ef75f1282b2f54.mp4",
+            "video_mobile": "shopify://files/videos/69e3f26e09ef75f1282b2f54.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "product_UNpRJb"
+      ],
+      "name": "Products carousel",
+      "settings": {
+        "button_style": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "products_carousel_cArJga": {
+      "type": "products-carousel",
+      "blocks": {
+        "product_nmhyn9": {
+          "type": "product",
+          "settings": {
+            "product": "pcbjhg",
+            "show_variant": false,
+            "video_desktop": "shopify://files/videos/69c132bcb16800ac35add6e5.mp4",
+            "video_mobile": "shopify://files/videos/69c132bcb16800ac35add6e5.mp4"
+          }
+        }
+      },
+      "block_order": [
+        "product_nmhyn9"
+      ],
+      "name": "Products carousel",
+      "settings": {
+        "button_style": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "default-page",
+    "richtext_V7Bcwb",
+    "products_carousel_YppX6m",
+    "products_carousel_j97gP3",
+    "products_carousel_cArJga"
+  ]
+}

@@ -1,0 +1,230 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "default-page": {
+      "type": "page-template",
+      "disabled": true,
+      "settings": {
+        "enable_heading": false,
+        "enable_content": true,
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "banner_animation_scale_nwFc8G": {
+      "type": "banner-animation-scale",
+      "blocks": {
+        "full_width_4QWepq": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "600px",
+            "mobile_image_height": "350px",
+            "media_type": "html_video",
+            "label": "",
+            "heading": "MACHINE X1",
+            "text": "<p>&nbsp;ENGINEERED FOR ENDURANCE</p>",
+            "button_text": "MACHINE X1",
+            "button_url": "shopify://collections/machine-x1-collection",
+            "button_aria": "",
+            "image_border_width": 0,
+            "image_border_indent": 10,
+            "html_video_desktop": "shopify://files/videos/FSL53385_FA26_MachineX1_30s_1920x1080_7becb576-2642-42ac-a9fd-49130b4a4cb5.mp4",
+            "html_video_mobile": "shopify://files/videos/FSL53385_FA26_MachineX1_30s_1920x1080.mp4",
+            "content_alignment": "center",
+            "content_alignment_mobile": "center",
+            "block_alignment_horizontal": "center",
+            "block_alignment_vertical": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_4QWepq"
+      ],
+      "name": "Banner animation scale",
+      "settings": {
+        "enable_rounded_corners": true,
+        "section_background": "#222222",
+        "content_background": "",
+        "is_text_content_background_blur": false,
+        "text_color": "#FFFFFF",
+        "link_color": "#D33636",
+        "button_background": "#FFFFFF",
+        "button_color": "#000000",
+        "button_border": "#FFFFFF",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#FFFFFF",
+        "button_border_hover": "#FFFFFF",
+        "overlay": "rgba(0,0,0, 0.3)",
+        "image_border_color": "#FFFFFF",
+        "container_width": "1952px",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "image_with_text_JTqBiQ": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/Machine_X1_Hero_GIF.gif",
+        "image_background": "rgba(0,0,0,0)",
+        "label": "MOVEMENT",
+        "heading": "THE ENGINE",
+        "text_content": "<p>Just like a supercar, what’s under the hood is what drives the passion. The heart of the Machine X1 is a technically complex Japanese automatic movement-completely open to the world through a fully skeletonized dial and exhibition case back. When talking to guests, this is your primary focal point: a living, breathing mechanical motor on the wrist that requires no batteries and never stops moving as long as you do.</p>",
+        "button_label": "DISCOVER",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://collections/machine-x1-collection",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "products_carousel_37qwcG": {
+      "type": "products-carousel",
+      "blocks": {
+        "product_PGmMTH": {
+          "type": "product",
+          "settings": {
+            "product": "me3284",
+            "show_variant": false,
+            "image_desktop": "shopify://shop_images/FSL43457_FA26_AD_31.jpg",
+            "image_mobile": "shopify://shop_images/FSL43457_FA26_AD_31.jpg"
+          }
+        },
+        "product_3pXMg8": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "show_variant": false
+          }
+        }
+      },
+      "block_order": [
+        "product_PGmMTH",
+        "product_3pXMg8"
+      ],
+      "name": "Products carousel",
+      "settings": {
+        "button_style": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_zexDQQ": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/Machine_X1_Movement_GIF.gif",
+        "image_background": "rgba(0,0,0,0)",
+        "label": "CASE",
+        "heading": "THE CHASSIS",
+        "text_content": "<p>A great engine needs a rigid, high-performance chassis to match. The Machine X1 introduces a sculpted 42mm tonneau case constructed from four distinct components secured by real, functional case screws. From the top- ring’s signature diamond knurling—evoking performance gear knobs—to the ultra-scratch-resistant sapphire crystal<br/>overhead, this section covers the heavy-duty craftsmanship that gives the watch its structural, premium feel.</p>",
+        "button_label": "DISCOVER",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://collections/machine-x1-collection",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "column_image_xbUM9A": {
+      "type": "column-image",
+      "blocks": {
+        "column_image_JG7KNt": {
+          "type": "column_image",
+          "settings": {
+            "image": "shopify://shop_images/ME3284_3_bdcb99c7-82cb-4827-8c27-7e76d4222e39.jpg",
+            "image_link": "shopify://collections/machine-x1-collection"
+          }
+        },
+        "column_image_pHYCaw": {
+          "type": "column_image",
+          "settings": {
+            "image": "shopify://shop_images/ME3284_5.jpg",
+            "image_link": "shopify://collections/machine-x1-collection"
+          }
+        },
+        "column_image_TkrUmx": {
+          "type": "column_image",
+          "settings": {
+            "image": "shopify://shop_images/ME3284_2.jpg",
+            "image_link": "shopify://collections/machine-x1-collection"
+          }
+        }
+      },
+      "block_order": [
+        "column_image_JG7KNt",
+        "column_image_pHYCaw",
+        "column_image_TkrUmx"
+      ],
+      "name": "Column image",
+      "settings": {
+        "title": "",
+        "aspect_ratio": "square",
+        "container_width": "100%",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "image_with_text_eFYJbQ": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/FSL43457_FA26_AD_32.jpg",
+        "image_background": "rgba(0,0,0,0)",
+        "label": "STRAP",
+        "heading": "AERODYNAMICS & TRIM",
+        "text_content": "<p>Performance isn’t just about raw power; it’s about how it handles on the track—or in this case, on the wrist. To complement the bold geometry of the case, the Machine X1 is outfitted with an performance silicone strap engineered for max comfort, flexibility, and sweat resistance. It’s light, durable, and styled to mimic racing tire aesthetics, ensuring the watch feels as fast and sleek as it looks.</p>",
+        "button_label": "DISCOVER",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://collections/machine-x1-collection",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "default-page",
+    "banner_animation_scale_nwFc8G",
+    "image_with_text_JTqBiQ",
+    "products_carousel_37qwcG",
+    "image_with_text_zexDQQ",
+    "column_image_xbUM9A",
+    "image_with_text_eFYJbQ"
+  ]
+}
