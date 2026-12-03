@@ -124,7 +124,7 @@ const ProductCardWithForm = () => {
     }
   }
   function updateButton(variant, button) {
-    if (!button) {
+    if (!button || button.hasAttribute("data-free-gift")) {
       return;
     }
     const isFormError = !button.matches(selectors.button);

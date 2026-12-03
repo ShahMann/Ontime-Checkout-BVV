@@ -128,7 +128,7 @@
 						<div class="cart-template__summary">
 							{%- render 'free-gift-promotions', section: section, heading: section.settings.free_gift_heading, visible_count: section.settings.free_gift_visible_count -%}
 							{%- render 'cart-discount' -%}
-							{% comment %} {%- render 'cart-notes', id: section.id -%} {% endcomment %}
+							{%- render 'cart-notes', id: section.id -%}
 							{%- render 'cart-shipping-calculator' -%}
 						</div>
 					</div>
@@ -333,7 +333,7 @@
 				{
 					"type": "number",
 					"id": "tier1_threshold",
-					"label": "Tier 1 threshold (SAR)"
+					"label": "Tier 1 threshold (KD)"
 				},
 				{
 					"type": "product_list",
@@ -349,7 +349,7 @@
 				{
 					"type": "number",
 					"id": "tier2_threshold",
-					"label": "Tier 2 threshold (SAR)",
+					"label": "Tier 2 threshold (KD)",
 					"info": "Leave blank to only offer tier 1"
 				},
 				{
@@ -365,7 +365,7 @@
 				{
 					"type": "number",
 					"id": "tier3_threshold",
-					"label": "Tier 3 threshold (SAR)",
+					"label": "Tier 3 threshold (KD)",
 					"info": "Leave blank to only offer up to tier 2"
 				},
 				{

@@ -1,0 +1,178 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "default-page": {
+      "type": "page-template",
+      "disabled": true,
+      "settings": {
+        "enable_heading": false,
+        "enable_content": true,
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "banner_animation_scale_gk8Pwa": {
+      "type": "banner-animation-scale",
+      "blocks": {
+        "full_width_g4NLMU": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "600px",
+            "mobile_image_height": "350px",
+            "media_type": "image",
+            "label": "",
+            "heading": "",
+            "text": "",
+            "button_text": "",
+            "button_url": "shopify://collections/fossil-x-minecraft",
+            "button_aria": "",
+            "image_desktop": "shopify://shop_images/Screenshot_2026-10-07_153942.png",
+            "image_mobile": "shopify://shop_images/pomelli_photoshoot_image_1_1_1007_10.png",
+            "image_border_width": 0,
+            "image_border_indent": 10,
+            "external_video_url_desktop": "",
+            "external_video_url_mobile": "",
+            "content_alignment": "center",
+            "content_alignment_mobile": "center",
+            "block_alignment_horizontal": "center",
+            "block_alignment_vertical": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_g4NLMU"
+      ],
+      "name": "Banner animation scale",
+      "settings": {
+        "enable_rounded_corners": true,
+        "section_background": "#222222",
+        "content_background": "",
+        "is_text_content_background_blur": false,
+        "text_color": "#ffffff",
+        "link_color": "#d33636",
+        "button_background": "#ffffff",
+        "button_color": "#000000",
+        "button_border": "#ffffff",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#ffffff",
+        "button_border_hover": "#ffffff",
+        "overlay": "rgba(0,0,0, 0.3)",
+        "image_border_color": "#ffffff",
+        "container_width": "1952px",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "richtext_pXGxWd": {
+      "type": "richtext",
+      "name": "Rich text",
+      "settings": {
+        "heading": "",
+        "subheading": "",
+        "text_content": "<p>Minecraft isn't just a game; it's a global phenomenon. This<br/>new three-piece collection maps directly onto the epic progression of the Minecraft<br/>universe—from exploring parallel dimensions like the fiery depths of The Nether<br/>and the dark void of The End, to embarking on an entirely new adventure in<br/>Minecraft Dungeons II. Each watch is packed with hidden gameplay easter eggs,<br/>custom materials, and lenticular caseback portals that transport the wearer<br/>across worlds.</p>",
+        "text_alignment": "center",
+        "enable_read_more": false,
+        "read_more_text": "Show more",
+        "show_less_text": "Show less",
+        "enable_button": false,
+        "button_text": "Shop Now",
+        "button_url": "",
+        "button_style": "primary",
+        "container_width": "inherit",
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
+        "offset_top_mobile": 0,
+        "offset_bottom_mobile": 0
+      }
+    },
+    "image_with_text_QVigfg": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/Minecraft_Dungeons_Hero.gif",
+        "image_background": "rgba(0,0,0,0)",
+        "label": "",
+        "heading": "More Bravery. More Thrills.",
+        "text_content": "<p><br/>&nbsp;Game on! The flagship piece of the collection is inspired by the highly anticipated Minecraft Dungeons II. Encased in 44mm deep blue stainless steel, the matte blue gradient dial showcases a glowing blue silhouette of the game's newest threat: the colossal Twisted Warden. Equipped with chronograph precision, custom weapon hands (Scythe, Hammer, and Sword), and a block-textured silicone strap, you are fully armed for the boss fight.&nbsp;<br/><br/></p>",
+        "button_label": "SHOP NOW",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://products/le1253",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_KaP9nB": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "right",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/Minecraft_Nether.gif",
+        "image_background": "rgba(0,0,0,0)",
+        "label": "",
+        "heading": "More Embers. More Antics.",
+        "text_content": "<p>The Nether watch brings the heat of Minecraft's subterranean underworld right to your wrist. Featuring a fiery lava-like dial set within a Netherite-inspired gunmetal case and integrated block-textured bracelet, this timepiece lights up the dark with soul-torch blue luminescence. Flip the case over to find a lenticular portal showing your way back to the Overworld.</p>",
+        "button_label": "SHOP NOW",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://products/le1251",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_kRgmxG": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "left",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/Minecraft_End_Hero.gif",
+        "image_background": "rgba(0,0,0,0)",
+        "label": "",
+        "heading": "More Grit. More Glory.",
+        "text_content": "<p>Capturing the ominous vastness of Minecraft’s final dimension, this watch features a jet-black stainless steel case, an obsidian-embossed leather strap, and flashes of vibrant purple—a direct head-nod to the Ender Dragon.The dial is packed with hidden details, from particle effects to End Crystals, and features an Overworld lenticular portal on the caseback.<br/></p>",
+        "button_label": "SHOP NOW",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://products/le1252",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "default-page",
+    "banner_animation_scale_gk8Pwa",
+    "richtext_pXGxWd",
+    "image_with_text_QVigfg",
+    "image_with_text_KaP9nB",
+    "image_with_text_kRgmxG"
+  ]
+}

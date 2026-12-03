@@ -268,6 +268,9 @@ const ProductForm = () => {
     quantityError.innerHTML = "";
   }
   function updateAddToCart({ submit }, currentVariant) {
+    if (submit.some((button) => button.hasAttribute("data-free-gift"))) {
+      return;
+    }
     const removeDisabled = () => submit.forEach((button) => button.removeAttribute("disabled"));
     const setDisabled = () => submit.forEach((button) => button.setAttribute("disabled", "disabled"));
     const setSubmitText = (text) => submit.forEach((button) => {

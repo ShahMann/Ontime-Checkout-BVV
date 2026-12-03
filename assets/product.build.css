@@ -2726,22 +2726,7 @@ store-availability .store-availability {
   border-bottom: none;
 }
 
-
-/* Frequently Bought Together Price an button UI start */
-
-.template-product .cbb-frequently-bought-recommendations-container {
-    display: flex;
-    flex-direction: column;
-    margin-bottom: 10px;
-}
-
-.template-product .cbb-frequently-bought-recommendations-container .cbb-frequently-bought-add-button {
-    background-color: var(--button-background-color-secondary);
-    color: #FFF;
-}
-
-/* Back button let right spaces in Mobile  */
 .template-product .pdp-header-container .collection-tree, 
 .template-product .pdp-header-container .back-button {
-    padding: 0 16px;
+  padding: 0 16px;
 }

@@ -149,9 +149,6 @@
                     {{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}
                   </li>
                 {%- endfor -%}
-				<li class="list-payment__item">
-					<img class="icon icon--full-color payment-tamara" style="width:60px;" src="https://cdn.tamara.co/assets/png/tamara-logo-badge-en.png">
-				</li>
               </ul>
             </div>
 		{% endif %}
@@ -168,6 +165,8 @@
 			{%- assign show_media_links 		= block.settings.show_media_links -%}
 			{%- assign show_follow_on_shop 		= false -%}
 			{%- assign show_about_block 		= false -%}
+		    {%- assign show_app_links 		= block.settings.show_app_links -%}
+
 
 			{%- if shop.features.follow_on_shop? and block.settings.enable_follow_on_shop -%}
 				{%- assign show_follow_on_shop 	= true -%}
@@ -226,6 +225,15 @@
 					{%- endif -%}
 				</div>
 			{%- endif -%}
+
+			{% if show_app_links %}
+  <div class="app-download">
+    <a href="https://play.google.com/store/apps/details?id=com.ontime.app.prod" target="_blank" rel="noopener" aria-label="Get it on Google Play"><img src="https://cdn.shopify.com/s/files/1/0697/4052/7783/files/google-play.png?v=1792158149" alt="Get it on Google Play" width="150" height="45" loading="lazy"></a>
+    <a href="https://apps.apple.com/app/ontime-online-shopping/id1496952000" target="_blank" rel="noopener" aria-label="Download on the App Store"><img src="https://cdn.shopify.com/s/files/1/0697/4052/7783/files/app-store.png?v=1792158162" alt="Download on the App Store" width="150" height="45" loading="lazy"></a>
+  </div>
+
+{% endif %}
+
 		{% endif %}
 
 		{%- if block.type == 'menu' -%}
@@ -270,9 +278,6 @@
                     {{ type | payment_type_svg_tag: class: 'icon icon--full-color' }}
                   </li>
                 {%- endfor -%}
-				<li class="list-payment__item">
-  <img class="icon icon--full-color payment-tamara" style="width:60px;" src="https://cdn.tamara.co/assets/png/tamara-logo-badge-en.png">
-</li>
               </ul>
             </div>
 		{% endif %}
@@ -427,9 +432,6 @@
 							{{ type | payment_type_svg_tag: class:'payment-icon' }}
 						</li>
 					{% endfor %}
-					<li class="list-payment__item">
-  <img class="icon icon--full-color payment-tamara" style="width:60px;" src="https://cdn.tamara.co/assets/png/tamara-logo-badge-en.png">
-</li>
 				</ul>
 			{%- endif -%}
 		</div>
@@ -769,6 +771,12 @@
 					"id": "show_media_links",
 					"type": "checkbox",
 					"label": "Show media links",
+					"default": true
+				},
+				{
+					"id": "show_app_links",
+					"type": "checkbox",
+					"label": "Show App links",
 					"default": true
 				},
 				{

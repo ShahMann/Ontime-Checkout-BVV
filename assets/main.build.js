@@ -2864,15 +2864,20 @@ const QuickView = () => {
     if (!formButton || !productLink) {
       return;
     }
+    const isFreeGift = formButton.hasAttribute("data-free-gift");
     if (!currentVariant) {
-      formButton.innerText = buttonContent.unavailable;
+      if (!isFreeGift) {
+        formButton.innerText = buttonContent.unavailable;
+      }
       formButton.disabled = true;
       return;
     }
-    let isPreorder = formButton.hasAttribute("data-preorder");
-    let addToCartText = isPreorder ? buttonContent.preOrder : buttonContent.addToCard;
-    formButton.innerText = currentVariant.available ? addToCartText : buttonContent.soldOut;
-    formButton.disabled = !currentVariant.available;
+    if (!isFreeGift) {
+      let isPreorder = formButton.hasAttribute("data-preorder");
+      let addToCartText = isPreorder ? buttonContent.preOrder : buttonContent.addToCard;
+      formButton.innerText = currentVariant.available ? addToCartText : buttonContent.soldOut;
+      formButton.disabled = !currentVariant.available;
+    }
     const url = new URL(productLink.href);
     url.searchParams.set("variant", currentVariant.id);
     productLink.href = url.pathname + url.search;

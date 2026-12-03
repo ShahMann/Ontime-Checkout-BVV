@@ -1,0 +1,191 @@
+/**
+ * Product price match request
+ * Markup: snippets/product-price-match.liquid
+ */
+price-match-request {
+  display: block;
+}
+
+html.price-match-is-open {
+  overflow: hidden;
+}
+
+.price-match__dialog {
+  width: min(600px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  border-radius: var(--global-border-radius, 0);
+  background-color: var(--color-background-popup-drawer, var(--color-background, #fff));
+  color: var(--color-text-primary);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.price-match__dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.price-match__container {
+  position: relative;
+  padding: 56px 24px 32px;
+}
+
+.price-match__title {
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.price-match__description {
+  margin-bottom: 24px;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.price-match__description > :last-child {
+  margin-bottom: 0;
+}
+
+.price-match__product {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 12px;
+  border: 1px solid var(--color-border-primary);
+  border-radius: var(--global-border-radius, 0);
+}
+
+.price-match__product-image {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.price-match__product-info {
+  min-width: 0;
+}
+
+.price-match__product-info p {
+  margin: 0;
+}
+
+.price-match__product-title {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.price-match__product-meta {
+  font-size: calc(var(--body-font-size) * 0.875);
+  color: var(--color-text-secondary);
+}
+
+.price-match__product-price {
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+.price-match__form {
+  display: grid;
+  gap: 16px;
+}
+
+.price-match__row {
+  display: grid;
+  gap: 16px;
+}
+
+.price-match__field {
+  min-width: 0;
+}
+
+.price-match__field input[aria-invalid="true"],
+.price-match__field textarea[aria-invalid="true"] {
+  border-color: var(--color-text-attention);
+}
+
+.price-match__textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.price-match__consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: calc(var(--body-font-size) * 0.875);
+  line-height: 1.4;
+}
+
+.price-match__consent input {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-top: 2px;
+  accent-color: var(--color-text-primary);
+}
+
+.price-match__consent a {
+  text-decoration: underline;
+}
+
+/* Honeypot: off screen, but not display:none (some bots skip hidden fields) */
+.price-match__hp {
+  position: absolute !important;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.price-match__status {
+  margin: 0;
+  text-align: center;
+  color: var(--color-text-attention);
+}
+
+.price-match__submit {
+  width: 100%;
+}
+
+.price-match__submit[aria-busy="true"] {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.price-match__success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  outline: none;
+}
+
+.price-match__success p {
+  margin: 0;
+}
+
+.price-match__success svg {
+  width: 32px;
+  height: 32px;
+  color: var(--color-text-success);
+}
+
+.price-match [hidden] {
+  display: none !important;
+}
+
+@media (min-width: 768px) {
+  .price-match__container {
+    padding: 56px 48px 40px;
+  }
+
+  .price-match__row {
+    grid-template-columns: 1fr 1fr;
+  }
+}

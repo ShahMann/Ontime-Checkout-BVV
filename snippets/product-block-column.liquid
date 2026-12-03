@@ -96,6 +96,8 @@
 					{%- render 'product-notify-me-button', block: block, section_id: section.id, product: product -%}
 				{%- when 'ask_question' -%}
 					{%- render 'product-ask-question-button', block: block, section_id: section.id -%}
+				{%- when 'price_match' -%}
+					{%- render 'product-price-match', block: block, product: product, section_id: section.id -%}
 				{%- when 'gift_wrap_product' -%}
 					{%- render 'product-gift-box', product: product, block: block -%}
 				{%- when 'countdown_timer' -%}
@@ -127,6 +129,8 @@
 					{%- render 'product-share-buttons', block: block, product: product, section_id: section.id -%}
 				{%- when 'benefits' -%}
 					{%- render 'product-benefits', block: block -%}
+				{%- when 'image_banner' -%}
+					{%- render 'product-image-banner', block: block -%}
 				{%- else -%}
 					{% if col == 'third_column' %}
 						{%- render block -%}

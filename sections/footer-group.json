@@ -52,32 +52,46 @@
           "type": "menu",
           "settings": {
             "menu_heading": "Company legal",
-            "menu": "company-legal"
+            "menu": "footer"
           }
         },
         "menu_QkVw3M": {
           "type": "menu",
           "settings": {
             "menu_heading": "Help & Information",
-            "menu": "footer"
+            "menu": "help-and-information"
           }
         },
         "payment_methods_mRdEbh": {
           "type": "payment_methods",
           "settings": {
             "heading": "Payment",
-            "payment_methods": "visa,master,knet,tabby"
+            "payment_methods": "visa,master,knet,taly"
+          }
+        },
+        "text_yCGhPG": {
+          "type": "text",
+          "settings": {
+            "logo_image_width": 180,
+            "text_content": "",
+            "show_media_links": false,
+            "show_app_links": true,
+            "enable_follow_on_shop": false
           }
         }
       },
       "block_order": [
         "menu",
         "menu_QkVw3M",
-        "payment_methods_mRdEbh"
+        "payment_methods_mRdEbh",
+        "text_yCGhPG"
       ],
       "custom_css": [
         ".footer-block.grid__item .payment-types {display: flex; gap: 1rem; margin-top: 1rem;}",
-        ".footer__social-links {display: flex; justify-content: center; align-items: center; margin-bottom: 10px;}"
+        ".footer__social-links {display: flex; justify-content: center; align-items: center; margin-bottom: 10px;}",
+        ".app-download {display: flex; flex-wrap: wrap; align-items: center; align-self: flex-start; gap: 8px;}",
+        ".app-download a {display: inline-flex; line-height: 0; text-decoration: none !important;}",
+        ".app-download img {display: block; max-width: 150px; height: auto;}"
       ],
       "settings": {
         "copyright_text": "Copyright © %date%.",
@@ -93,32 +107,32 @@
         "newsletter_placeholder_text": "Enter email address...",
         "newsletter_button_text": "Subscribe",
         "newsletter_success_message": "Thanks for subscribing",
-        "section_background": "#a36246",
+        "section_background": "#91553d",
         "menu_headings_color": "#ffffff",
         "text_color": "#ffffff",
         "copyright_text_color": "#e9e9e9",
         "link_color": "#ffffff",
-        "link_hover_color": "#cb9279",
+        "link_hover_color": "#a77764",
         "button_icon_color_social": "#ffffff",
-        "button_icon_color_social_hover": "#cb9279",
-        "newsletter_background": "#cb9279",
+        "button_icon_color_social_hover": "#a77764",
+        "newsletter_background": "#a77764",
         "newsletter_icon_background": "#404661",
         "newsletter_heading_color": "#ffffff",
         "newsletter_text_color": "#e9e9e9",
         "newsletter_input_color": "#000000",
-        "newsletter_input_placeholder_color": "#cb9279",
+        "newsletter_input_placeholder_color": "#a77764",
         "newsletter_input_background": "#f8f6f5",
         "newsletter_button_color": "#ffffff",
-        "newsletter_button_background": "#cb9279",
+        "newsletter_button_background": "#a77764",
         "newsletter_button_color_hover": "#000000",
-        "newsletter_button_background_hover": "#a36246",
+        "newsletter_button_background_hover": "#91553d",
         "bottom_footer_border_color": "#ffffff",
         "button_top_color": "#000000",
         "button_top_background": "#ffffff",
         "button_top_border": "#e9e9e9",
         "button_top_color_hover": "#ffffff",
-        "button_top_background_hover": "#cb9279",
-        "button_top_border_hover": "#cb9279"
+        "button_top_background_hover": "#a77764",
+        "button_top_border_hover": "#a77764"
       }
     }
   },

@@ -3,7 +3,7 @@
   Snippet: Breadcrumb
 ------------------------------------------------------------------------------
 {% endcomment %}
-
+{% unless template.suffix == 'gifting' %}
 {% capture breadcrumb_seperator %}
 	<span aria-hidden="true" class="breadcrumb__separator">{% render 'icons', icon: 'arrow-right' %}</span>
 {% endcapture %}
@@ -131,4 +131,5 @@
 			{% endif %}
 		</div>
 	</nav>
+{% endunless %}
 {% endunless %}

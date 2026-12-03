@@ -1,0 +1,336 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "collection-header": {
+      "type": "collection-header",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "show_title": false,
+        "show_image": false,
+        "show_description": true,
+        "show_breadcrumbs_swatches": true,
+        "show_countdown_timer": false,
+        "hide_breadcrumbs": true,
+        "overlay_color": "linear-gradient(90deg, rgba(255, 255, 255, 1), rgba(249, 32, 32, 0) 68%)",
+        "banner_image_text": "#1f3d2b",
+        "timer_cell_background_color": "#4d71f9",
+        "timer_cell_color": "#000000",
+        "container_width": "1432px"
+      }
+    },
+    "collection-body": {
+      "type": "collection-body",
+      "blocks": {
+        "block-1": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "heading": "Rose Gold Elegance",
+            "button_label": "Shop Now",
+            "button_link": "/",
+            "background": "#0a0a08",
+            "text_color": "#ffffff",
+            "button_label_color": "#ffffff",
+            "button_background": "rgba(0,0,0,0)",
+            "button_border": "#ffffff",
+            "button_label_hover": "#1f3d2b",
+            "button_background_hover": "#1f3d2b",
+            "button_border_hover": "#ffffff"
+          }
+        },
+        "block-2": {
+          "type": "custom_liquid",
+          "disabled": true,
+          "settings": {
+            "heading": "Minimalist Gold Bar Bracelet",
+            "button_label": "Shop Now",
+            "button_link": "/",
+            "background": "#1f3d2b",
+            "text_color": "#ffffff",
+            "button_label_color": "#ffffff",
+            "button_background": "rgba(0,0,0,0)",
+            "button_border": "#ffffff",
+            "button_label_hover": "#404c38",
+            "button_background_hover": "#ffffff",
+            "button_border_hover": "#ffffff"
+          }
+        }
+      },
+      "block_order": [
+        "block-1",
+        "block-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "filters_type": "sidebar",
+        "show_grid_selector": true,
+        "show_color_swatch_in_filters": false,
+        "disable_lazy": false,
+        "paginate_by": 24,
+        "pagination_type": "pagination",
+        "container_width": "inherit",
+        "offset_top_desktop": 16,
+        "offset_bottom_desktop": 60,
+        "offset_top_mobile": 16,
+        "offset_bottom_mobile": 30
+      }
+    },
+    "general_banner_Y8ix9a": {
+      "type": "general-banner",
+      "blocks": {
+        "full_width_Bh86rE": {
+          "type": "full_width",
+          "settings": {
+            "desktop_image_height": "600px",
+            "mobile_image_height": "350px",
+            "media_type": "image",
+            "label": "",
+            "heading": "",
+            "text": "",
+            "button_text": "",
+            "button_url": "/",
+            "button_aria": "",
+            "image_desktop": "shopify://shop_images/Gifting_Banners.png",
+            "image_mobile": "shopify://shop_images/pd79sfrqvmhskf1hf8t3vhm1ah8j1w62.png",
+            "image_border_width": 0,
+            "image_border_indent": 10,
+            "external_video_url_desktop": "",
+            "external_video_url_mobile": "",
+            "content_alignment": "center",
+            "content_alignment_mobile": "center",
+            "block_alignment_horizontal": "center",
+            "block_alignment_vertical": "center"
+          }
+        }
+      },
+      "block_order": [
+        "full_width_Bh86rE"
+      ],
+      "name": "General banner",
+      "settings": {
+        "enable_rounded_corners": true,
+        "section_background": "#222222",
+        "content_background": "",
+        "is_text_content_background_blur": false,
+        "text_color": "#ffffff",
+        "link_color": "#d33636",
+        "button_background": "#ffffff",
+        "button_color": "#000000",
+        "button_border": "#ffffff",
+        "button_background_hover": "#000000",
+        "button_color_hover": "#ffffff",
+        "button_border_hover": "#ffffff",
+        "overlay": "rgba(0,0,0, 0.3)",
+        "image_border_color": "#ffffff",
+        "container_width": "1952px",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "gifting_options_bCkmEr": {
+      "type": "gifting-options",
+      "blocks": {
+        "collection_tile_CigUPt": {
+          "type": "collection_tile",
+          "name": "Engraving",
+          "settings": {
+            "collection": "personalize",
+            "image": "shopify://shop_images/pd729qt1g412qctn1p7vtvp6fs8jz1k4.png",
+            "label": "",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_xBza4z": {
+          "type": "collection_tile",
+          "name": "For Him",
+          "settings": {
+            "collection": "watches_men",
+            "image": "shopify://shop_images/For_him.png",
+            "label": "",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_j63g7T": {
+          "type": "collection_tile",
+          "name": "For Her",
+          "settings": {
+            "collection": "watches_women",
+            "image": "shopify://shop_images/For_her.png",
+            "label": "For Her",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_jPMcq6": {
+          "type": "collection_tile",
+          "name": "For Kids",
+          "settings": {
+            "collection": "kids-watches",
+            "image": "shopify://shop_images/For_kids.png",
+            "label": "For Kids",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_fgyDk7": {
+          "type": "collection_tile",
+          "name": "Jewelry",
+          "settings": {
+            "collection": "jewelry",
+            "image": "shopify://shop_images/Jewelryy.png",
+            "label": "Jewelry",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_B6wVG3": {
+          "type": "collection_tile",
+          "name": "For Corporate",
+          "settings": {
+            "collection": "accessories",
+            "image": "shopify://shop_images/Corporate.png",
+            "label": "For Corporate",
+            "custom_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_tile_CigUPt",
+        "collection_tile_xBza4z",
+        "collection_tile_j63g7T",
+        "collection_tile_jPMcq6",
+        "collection_tile_fgyDk7",
+        "collection_tile_B6wVG3"
+      ],
+      "name": "Shop by Recipient",
+      "settings": {
+        "title": "Shop by Recipient",
+        "container_width": "1432px",
+        "columns_desktop": 3,
+        "columns_mobile": 2,
+        "image_ratio": "1 / 1",
+        "radius": 6,
+        "bg_color": "rgba(0,0,0,0)",
+        "tile_bg": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "gifting_options_xfzmM9": {
+      "type": "gifting-options",
+      "blocks": {
+        "collection_tile_NNc3RU": {
+          "type": "collection_tile",
+          "name": "New Year",
+          "settings": {
+            "collection": "personalize",
+            "image": "shopify://shop_images/pd7f0gp3gpn1hayejqf7pqcnr18k7ppf.png",
+            "label": "New Year",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_nYbhX4": {
+          "type": "collection_tile",
+          "name": "Celebration",
+          "settings": {
+            "collection": "new-in-watches",
+            "image": "shopify://shop_images/Celebrationn.png",
+            "label": "Celebration",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_kzitJy": {
+          "type": "collection_tile",
+          "name": "Birthday",
+          "settings": {
+            "collection": "sets-1",
+            "image": "shopify://shop_images/Birthdays.png",
+            "label": "Birthday",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_tbiMrL": {
+          "type": "collection_tile",
+          "name": "Graduation",
+          "disabled": true,
+          "settings": {
+            "collection": "personalize",
+            "image": "shopify://shop_images/Graduationn.png",
+            "label": "Graduation",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_zzzMTW": {
+          "type": "collection_tile",
+          "name": "Anniversary",
+          "settings": {
+            "collection": "rings",
+            "image": "shopify://shop_images/Anniversaryy.png",
+            "label": "Anniversary",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_q8wyPk": {
+          "type": "collection_tile",
+          "name": "Ramadan",
+          "disabled": true,
+          "settings": {
+            "collection": "ramadan",
+            "image": "shopify://shop_images/Ramadann.png",
+            "label": "Ramadan",
+            "custom_link": ""
+          }
+        },
+        "collection_tile_Aj4cGX": {
+          "type": "collection_tile",
+          "name": "Gift Cards",
+          "settings": {
+            "collection": "gift-cards",
+            "image": "shopify://shop_images/pd7dmgnwdtnbyj11ebvejw6dkn8jzh0j.png",
+            "label": "",
+            "custom_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_tile_NNc3RU",
+        "collection_tile_nYbhX4",
+        "collection_tile_kzitJy",
+        "collection_tile_tbiMrL",
+        "collection_tile_zzzMTW",
+        "collection_tile_q8wyPk",
+        "collection_tile_Aj4cGX"
+      ],
+      "name": "Shop by Occasion",
+      "settings": {
+        "title": "Shop by Occasion",
+        "container_width": "1432px",
+        "columns_desktop": 3,
+        "columns_mobile": 2,
+        "image_ratio": "1 / 1",
+        "radius": 18,
+        "bg_color": "rgba(0,0,0,0)",
+        "tile_bg": "rgba(0,0,0,0)",
+        "text_color": "rgba(0,0,0,0)",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "collection-header",
+    "collection-body",
+    "general_banner_Y8ix9a",
+    "gifting_options_bCkmEr",
+    "gifting_options_xfzmM9"
+  ]
+}

@@ -48,7 +48,7 @@
 {% assign show_additional_phone 			= false %}
 {% assign use_slider 						= false %}
 
-{% if section.blocks.size > 0 %}
+{% if section.blocks.size > 0 and layout != 'ticker' %}
 	{% assign use_slider = true %}
 {% endif %}
 
@@ -618,7 +618,7 @@
 
 		.announcement-bar .announcement-bar__ticker:not(.is-loading) .announcement-bar__ticker-item {
 			opacity: 1;
-			animation-name: animate;
+			animation-name: announcement-ticker;
 			animation-duration: var(--mobile-movement-speed);
 			animation-timing-function: linear;
 			animation-delay: var(--mobile-negative-movement-speed);
@@ -688,7 +688,7 @@
 			--animateEnd: 50%;
 		}
 
-		@keyframes animate {
+		@keyframes announcement-ticker {
 			0% {
 				transform: translateX(0%);
 			}

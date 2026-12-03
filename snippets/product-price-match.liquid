@@ -1,0 +1,342 @@
+{%- comment -%}
+------------------------------------------------------------------------------
+  Snippet: Product price match
+  Renders the "Request for a price match" button and its popup form on the PDP.
+  On submit the form is posted to the Ontime middleware
+  (POST {settings.public_api_url}/api/v1/price-match-request), which emails the
+  request to the team. Gift cards never show the button.
+
+  Accepts:
+  - block: {Object} The price_match block
+  - product: {Object}
+  - section_id: {String}
+
+  Usage:
+  {% render 'product-price-match', block: block, product: product, section_id: section.id %}
+------------------------------------------------------------------------------
+{%- endcomment -%}
+
+{%- if product != blank and product.gift_card? == false -%}
+	{%- liquid
+		assign id = section_id | append: '-' | append: block.id
+
+		assign button_label_default = 'products.product.price_match.button_label' | t
+		assign heading_default = 'products.product.price_match.heading' | t
+		assign success_default = 'products.product.price_match.success' | t
+		assign submit_default = 'products.product.price_match.submit' | t
+
+		assign button_label = block.settings.button_label | default: button_label_default
+		assign button_icon = block.settings.button_icon
+		assign heading = block.settings.heading | default: heading_default
+		assign description = block.settings.description
+		assign success_message = block.settings.success_message | default: success_default
+		assign submit_button_label = block.settings.submit_button_label | default: submit_default
+		assign button_style = block.settings.button_style | default: 'secondary'
+		assign terms_page = block.settings.terms_page
+		assign current_variant = product.selected_or_first_available_variant
+		assign currency = cart.currency.iso_code
+	-%}
+
+	{%- capture styles -%}
+		--offset-top-desktop: {{ block.settings.offset_top_desktop }}px; {{-  -}}
+		--offset-bottom-desktop: {{ block.settings.offset_bottom_desktop }}px; {{-  -}}
+		--offset-top-mobile: {{ block.settings.offset_top_mobile }}px; {{-  -}}
+		--offset-bottom-mobile: {{ block.settings.offset_bottom_mobile }}px;
+	{%- endcapture -%}
+
+	{{ 'product-price-match.css' | asset_url | stylesheet_tag }}
+	<script src="{{ 'product-price-match.js' | asset_url }}" defer></script>
+
+	<price-match-request class="price-match product__button-link-wrapper" style="{{ styles }}" {{ block.shopify_attributes }}>
+		<div class="product__button-link-container">
+			<button
+				type="button"
+				class="button-link button-link--with-icon focus-visible-outline"
+				aria-haspopup="dialog"
+				aria-controls="PriceMatchDialog-{{ id }}"
+				data-price-match-open
+			>
+				{%- if button_icon != blank -%}
+					<img
+						class="button-link__icon"
+						src="{{ button_icon | image_url: width: 24, height: 24 }}"
+						srcset="{{ button_icon | image_url: width: 24, height: 24 }} 1x, {{ button_icon | image_url: width: 48, height: 48 }} 2x"
+						alt=""
+						aria-hidden="true"
+						width="24"
+						height="24"
+						loading="lazy"
+					>
+				{%- endif -%}
+
+				<span class="button-link__text">{{ button_label }}</span>
+
+				{% render 'icons', icon: 'arrow-right' %}
+			</button>
+		</div>
+
+		<dialog
+			id="PriceMatchDialog-{{ id }}"
+			class="price-match__dialog"
+			aria-labelledby="PriceMatchTitle-{{ id }}"
+			data-price-match-dialog
+		>
+			<div class="price-match__container">
+				<button
+					type="button"
+					class="price-match__close popup-close-icon-button focus-visible-outline"
+					aria-label="{{ 'general.accessibility.close_modal' | t | escape }}"
+					data-price-match-close
+				>
+					{% render 'icons', icon: 'menu-close' %}
+				</button>
+
+				<h2 id="PriceMatchTitle-{{ id }}" class="price-match__title h3">{{ heading }}</h2>
+
+				{%- if description != blank -%}
+					<div class="price-match__description rte">{{ description }}</div>
+				{%- endif -%}
+
+				<div class="price-match__product">
+					{%- assign summary_image = current_variant.featured_image | default: product.featured_image -%}
+					{%- if summary_image -%}
+						<img
+							class="price-match__product-image"
+							src="{{ summary_image | image_url: width: 160 }}"
+							alt=""
+							width="72"
+							height="72"
+							loading="lazy"
+							data-price-match-image
+						>
+					{%- else -%}
+						<img class="price-match__product-image" alt="" width="72" height="72" hidden data-price-match-image>
+					{%- endif -%}
+					<div class="price-match__product-info">
+						<p class="price-match__product-title">{{ product.title }}</p>
+						<p class="price-match__product-meta" data-price-match-variant-title {% if product.has_only_default_variant %}hidden{% endif %}>
+							{{- current_variant.title -}}
+						</p>
+						<p class="price-match__product-meta" data-price-match-sku-wrapper {% if current_variant.sku == blank %}hidden{% endif %}>
+							{{ 'products.product.price_match.sku' | t }}: <span data-price-match-sku>{{ current_variant.sku }}</span>
+						</p>
+						<p class="price-match__product-price">
+							{{ 'products.product.price_match.our_price' | t }}: <span data-price-match-price>{{ current_variant.price | money }}</span>
+						</p>
+					</div>
+				</div>
+
+				<form class="price-match__form" novalidate data-price-match-form>
+					<div class="price-match__row">
+						<div class="price-match__field">
+							<label class="label-input label-input--required" for="PriceMatchName-{{ id }}">
+								{{- 'products.product.price_match.name' | t -}}
+							</label>
+							<input
+								id="PriceMatchName-{{ id }}"
+								type="text"
+								name="customer_name"
+								value="{{ customer.name | escape }}"
+								autocomplete="name"
+								maxlength="100"
+								required
+								aria-required="true"
+								aria-describedby="PriceMatchName-{{ id }}-error"
+							>
+							<p id="PriceMatchName-{{ id }}-error" class="input-error" hidden data-price-match-error></p>
+						</div>
+
+						<div class="price-match__field">
+							<label class="label-input label-input--required" for="PriceMatchEmail-{{ id }}">
+								{{- 'products.product.price_match.email' | t -}}
+							</label>
+							<input
+								id="PriceMatchEmail-{{ id }}"
+								type="email"
+								name="customer_email"
+								value="{{ customer.email | escape }}"
+								autocomplete="email"
+								autocapitalize="off"
+								maxlength="254"
+								required
+								aria-required="true"
+								aria-describedby="PriceMatchEmail-{{ id }}-error"
+							>
+							<p id="PriceMatchEmail-{{ id }}-error" class="input-error" hidden data-price-match-error></p>
+						</div>
+					</div>
+
+					<div class="price-match__field">
+						<label class="label-input label-input--required" for="PriceMatchPhone-{{ id }}">
+							{{- 'products.product.price_match.phone' | t -}}
+						</label>
+						<input
+							id="PriceMatchPhone-{{ id }}"
+							type="tel"
+							name="customer_phone"
+							value="{{ customer.phone | escape }}"
+							autocomplete="tel"
+							maxlength="20"
+							required
+							aria-required="true"
+							aria-describedby="PriceMatchPhone-{{ id }}-error"
+						>
+						<p id="PriceMatchPhone-{{ id }}-error" class="input-error" hidden data-price-match-error></p>
+					</div>
+
+					<div class="price-match__row">
+						<div class="price-match__field">
+							<label class="label-input label-input--required" for="PriceMatchCompetitor-{{ id }}">
+								{{- 'products.product.price_match.competitor_name' | t -}}
+							</label>
+							<input
+								id="PriceMatchCompetitor-{{ id }}"
+								type="text"
+								name="competitor_name"
+								autocomplete="off"
+								maxlength="150"
+								required
+								aria-required="true"
+								aria-describedby="PriceMatchCompetitor-{{ id }}-error"
+							>
+							<p id="PriceMatchCompetitor-{{ id }}-error" class="input-error" hidden data-price-match-error></p>
+						</div>
+
+						<div class="price-match__field">
+							<label class="label-input label-input--required" for="PriceMatchCompetitorPrice-{{ id }}">
+								{{- 'products.product.price_match.competitor_price' | t: currency: currency -}}
+							</label>
+							<input
+								id="PriceMatchCompetitorPrice-{{ id }}"
+								type="number"
+								name="competitor_price"
+								inputmode="decimal"
+								min="0"
+								step="any"
+								autocomplete="off"
+								required
+								aria-required="true"
+								aria-describedby="PriceMatchCompetitorPrice-{{ id }}-error"
+							>
+							<p id="PriceMatchCompetitorPrice-{{ id }}-error" class="input-error" hidden data-price-match-error></p>
+						</div>
+					</div>
+
+					<div class="price-match__field">
+						<label class="label-input" for="PriceMatchCompetitorUrl-{{ id }}">
+							{{- 'products.product.price_match.competitor_url' | t -}}
+						</label>
+						<input
+							id="PriceMatchCompetitorUrl-{{ id }}"
+							type="text"
+							name="competitor_url"
+							inputmode="url"
+							autocomplete="off"
+							autocapitalize="off"
+							spellcheck="false"
+							maxlength="2048"
+							placeholder="https://"
+							aria-describedby="PriceMatchCompetitorUrl-{{ id }}-error"
+						>
+						<p id="PriceMatchCompetitorUrl-{{ id }}-error" class="input-error" hidden data-price-match-error></p>
+					</div>
+
+					<div class="price-match__field">
+						<label class="label-input" for="PriceMatchMessage-{{ id }}">
+							{{- 'products.product.price_match.message' | t -}}
+						</label>
+						<textarea
+							id="PriceMatchMessage-{{ id }}"
+							class="price-match__textarea"
+							name="message"
+							maxlength="1000"
+						></textarea>
+					</div>
+
+					{%- comment -%} Honeypot: hidden from people, bots fill it in. The middleware drops requests where it is set. {%- endcomment -%}
+					<div class="price-match__hp" aria-hidden="true">
+						<label for="PriceMatchWebsite-{{ id }}">Website</label>
+						<input id="PriceMatchWebsite-{{ id }}" type="text" name="website" tabindex="-1" autocomplete="off">
+					</div>
+
+					<div class="price-match__field">
+						<div class="price-match__consent">
+							<input
+								id="PriceMatchConsent-{{ id }}"
+								type="checkbox"
+								name="consent"
+								value="true"
+								required
+								aria-required="true"
+								aria-describedby="PriceMatchConsent-{{ id }}-error"
+							>
+							<label for="PriceMatchConsent-{{ id }}">
+								{%- if terms_page != blank -%}
+									{%- capture terms_link -%}<a href="{{ terms_page.url }}" target="_blank" rel="noopener">{{ 'products.product.price_match.terms_link' | t }}</a>{%- endcapture -%}
+									{{- 'products.product.price_match.consent_with_terms_html' | t: terms_link: terms_link -}}
+								{%- else -%}
+									{{- 'products.product.price_match.consent' | t -}}
+								{%- endif -%}
+							</label>
+						</div>
+						<p id="PriceMatchConsent-{{ id }}-error" class="input-error" hidden data-price-match-error></p>
+					</div>
+
+					<p class="price-match__status" role="alert" hidden data-price-match-status></p>
+
+					<button type="submit" class="price-match__submit button button--{{ button_style }}" data-price-match-submit>
+						<span data-price-match-submit-label>{{ submit_button_label }}</span>
+					</button>
+				</form>
+
+				<div class="price-match__success" tabindex="-1" hidden data-price-match-success>
+					{% render 'icons', icon: 'check' %}
+					<p>{{ success_message }}</p>
+					<button type="button" class="button button--{{ button_style }}" data-price-match-close>
+						{{- 'products.product.price_match.close' | t -}}
+					</button>
+				</div>
+			</div>
+		</dialog>
+
+		<script type="application/json" data-price-match-config>
+			{
+				"productId": {{ product.id | json }},
+				"productTitle": {{ product.title | json }},
+				"vendor": {{ product.vendor | json }},
+				"productUrl": {{ request.origin | append: product.url | json }},
+				"currency": {{ currency | json }},
+				"locale": {{ request.locale.iso_code | json }},
+				"customerId": {{ customer.id | json }},
+				"selectedVariantId": {{ current_variant.id | json }},
+				"hasOnlyDefaultVariant": {{ product.has_only_default_variant | json }},
+				"variants": [
+					{%- for variant in product.variants -%}
+						{%- assign variant_image = variant.featured_image | default: product.featured_image -%}
+						{
+							"id": {{ variant.id | json }},
+							"title": {{ variant.title | json }},
+							"sku": {{ variant.sku | json }},
+							"price": {{ variant.price | divided_by: 100.0 | json }},
+							"priceFormatted": {{ variant.price | money | strip_html | json }},
+							"image": {% if variant_image %}{{ variant_image | image_url: width: 160 | prepend: 'https:' | json }}{% else %}null{% endif %}
+						}{%- unless forloop.last -%},{%- endunless -%}
+					{%- endfor -%}
+				],
+				"messages": {
+					"required": {{ 'products.product.price_match.errors.required' | t | json }},
+					"email": {{ 'products.product.price_match.errors.email' | t | json }},
+					"phone": {{ 'products.product.price_match.errors.phone' | t | json }},
+					"price": {{ 'products.product.price_match.errors.price' | t | json }},
+					"priceNotLower": {{ 'products.product.price_match.errors.price_not_lower' | t | json }},
+					"url": {{ 'products.product.price_match.errors.url' | t | json }},
+					"consent": {{ 'products.product.price_match.errors.consent' | t | json }},
+					"duplicate": {{ 'products.product.price_match.errors.duplicate' | t | json }},
+					"rateLimited": {{ 'products.product.price_match.errors.rate_limited' | t | json }},
+					"generic": {{ 'products.product.price_match.errors.generic' | t | json }},
+					"sending": {{ 'products.product.price_match.sending' | t | json }}
+				}
+			}
+		</script>
+	</price-match-request>
+{%- endif -%}

@@ -3323,7 +3323,8 @@ body.rtl .drawer.drawer--left {
 }
 .header-menu .header-menu__item.header-menu__item--secondary.sale-menu-item span,
 .header-mobile__menu-item.header-mobile__menu-item-link.sale-menu-item span{
-  color:rgb(255, 255, 255) !important;
+  /* color: #c82127 !important; */
+  color: #fff !important;
   font-weight: bold;
 }
 @media (min-width: 1200px) {
@@ -5094,5 +5095,8 @@ body .product-add-to-cart .product-personalizer{
 }
 
 .product-inventory-status__text.hidden {
+  display: none !important;
+}
+.redirect_gifting .header-mobile__menu-item-toggle-icon {
   display: none !important;
 }

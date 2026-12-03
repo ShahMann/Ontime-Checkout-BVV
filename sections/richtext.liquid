@@ -14,13 +14,22 @@
 {%- assign show_less_text 		= section.settings.show_less_text -%}
 {%- assign container 			= section.settings.container_width -%}
 
+{%- assign enable_button 		= section.settings.enable_button -%}
+{%- assign button_text 		= section.settings.button_text -%}
+{%- assign button_url 			= section.settings.button_url -%}
+{%- assign button_style 		= section.settings.button_style -%}
+
+{%- if enable_button and button_text != blank and button_url != blank -%}
+	{%- assign show_button = true -%}
+{%- endif -%}
+
 {% if container == 'inherit' %}
 	{% assign container_width = settings.container_width %}
 {% else %}
 	{% assign container_width = container %}
 {% endif %}
 
-{%- if heading != blank or text_content != blank -%}
+{%- if heading != blank or text_content != blank or show_button -%}
 	{%- render 'adastra' with '/src/styles/text-section.scss' -%}
 
 	{%- style -%}
@@ -72,6 +81,12 @@
 						{%- render 'icons', icon: 'arrow-down' -%}
 					</button>
 				{% endif %}
+			{%- endif -%}
+
+			{%- if show_button -%}
+				<a class="text-section__button button button--{{- button_style -}}" href="{{- button_url -}}">
+					{{- button_text -}}
+				</a>
 			{%- endif -%}
 		</div>
 	</section>
@@ -142,6 +157,52 @@
 				"id": "show_less_text",
 				"label": "Show less button label",
 				"default": "Show less"
+			},
+			{
+				"type": "header",
+				"content": "Button"
+			},
+			{
+				"type": "checkbox",
+				"id": "enable_button",
+				"label": "Enable button",
+				"default": false,
+				"info": "Turn on to show a button below the text. The button only displays when this is enabled and both the label and link are filled in."
+			},
+			{
+				"type": "text",
+				"id": "button_text",
+				"label": "Button label",
+				"default": "Shop Now"
+			},
+			{
+				"type": "url",
+				"id": "button_url",
+				"label": "Button link"
+			},
+			{
+				"type": "select",
+				"id": "button_style",
+				"label": "Button style",
+				"options": [
+					{
+						"value": "primary",
+						"label": "Primary"
+					},
+					{
+						"value": "secondary",
+						"label": "Secondary"
+					},
+					{
+						"value": "primary-border",
+						"label": "Primary with border"
+					},
+					{
+						"value": "secondary-border",
+						"label": "Secondary with border"
+					}
+				],
+				"default": "primary"
 			},
 			{
 				"type": "header",

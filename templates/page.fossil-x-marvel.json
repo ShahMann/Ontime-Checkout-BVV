@@ -21,10 +21,10 @@
         "offset_bottom_mobile": 25
       }
     },
-    "slideshow_xaPc6m": {
+    "slideshow_CxgCrq": {
       "type": "slideshow",
       "blocks": {
-        "image_UN7g4b": {
+        "image_CEdd8a": {
           "type": "image",
           "settings": {
             "image_desktop": "shopify://shop_images/su26_6-12_marvel_hero_d.webp",
@@ -33,7 +33,7 @@
             "description": "<p>It’s an epic battle of two Marvel legends in one collectible watch series.</p><p>The savage strength of The Hulk faces off against the web-slinging powers of Spider-Man in authentic designs inspired by original Marvel comics, bringing all the illustrated action to your wrist.Who will prevail? </p><p>Pick your side and let your watch tell the story.</p>",
             "button_text": "MARVEL COLLECTION",
             "button_aria_label": "Home page",
-            "button_link": "/",
+            "button_link": "shopify://collections/marvel-collection",
             "open_in_new_tab": false,
             "make_link_full_slide": true,
             "second_button_text": "",
@@ -45,22 +45,22 @@
             "vertical_content_alignment": "slideshow__slide-content--middle",
             "background_color": "#757575",
             "background_content": "",
-            "heading_color": "#FFFFFF",
-            "description_color": "#FFFFFF",
+            "heading_color": "#ffffff",
+            "description_color": "#ffffff",
             "button_text_color": "#000000",
-            "button_background_color": "#FFFFFF",
-            "button_border_color": "#FFFFFF",
+            "button_background_color": "#ffffff",
+            "button_border_color": "#ffffff",
             "button_text_color_hover": "#000000",
-            "button_background_color_hover": "#4D71F9",
-            "button_border_color_hover": "#4D71F9",
-            "second_button_text_color": "#FFFFFF",
+            "button_background_color_hover": "#4d71f9",
+            "button_border_color_hover": "#4d71f9",
+            "second_button_text_color": "#ffffff",
             "second_button_text_color_hover": "#000000",
             "overlay_color": "linear-gradient(180deg, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3) 100%)"
           }
         }
       },
       "block_order": [
-        "image_UN7g4b"
+        "image_CEdd8a"
       ],
       "name": "Slideshow",
       "settings": {
@@ -72,29 +72,29 @@
         "autoplay_speed": 5,
         "animation_speed": 0.5,
         "animation_type": "creative",
-        "background_color": "#FFFFFF",
-        "pagination_color": "#FFFFFF",
+        "background_color": "#ffffff",
+        "pagination_color": "#ffffff",
         "arrows_background_color": "rgba(255, 255, 255, 0.3)",
         "enable_arrows_glass_effect": true,
         "arrows_color": "#fff",
         "arrows_border_color": "",
         "arrows_background_color_hover": "#4D71F9",
         "arrows_color_hover": "#000000",
-        "arrows_border_color_hover": "#4D71F9",
+        "arrows_border_color_hover": "#4d71f9",
         "container_width": "inherit",
         "height_desktop": 100,
         "height_mobile": 100,
         "subtract_header_height": true,
         "offset_top_desktop": 20,
-        "offset_bottom_desktop": 40,
+        "offset_bottom_desktop": 13,
         "offset_top_mobile": 20,
-        "offset_bottom_mobile": 25
+        "offset_bottom_mobile": 13
       }
     },
-    "image_with_text_CN8Tw3": {
+    "image_with_text_fnytkf": {
       "type": "image-with-text",
       "blocks": {
-        "logo_k9gLR4": {
+        "logo_NGg399": {
           "type": "logo",
           "settings": {
             "logo_image": "shopify://shop_images/su26_marvel_icon_spidey.png"
@@ -102,7 +102,7 @@
         }
       },
       "block_order": [
-        "logo_k9gLR4"
+        "logo_NGg399"
       ],
       "name": "Image with text",
       "settings": {
@@ -110,7 +110,7 @@
         "text_alignment": "center",
         "enable_animation": false,
         "image": "shopify://shop_images/su26_marvel_sticker_spidey.png",
-        "image_background": "rgba(0,0,0,0)",
+        "image_background": "#ffffff",
         "label": "Automatic Watch",
         "heading": "Spider-Man",
         "text_content": "<p>Is your Spidey sense tingling? Cast your web for this collectible design</p>",
@@ -125,38 +125,38 @@
         "offset_bottom_mobile": 15
       }
     },
-    "gallery_grid_ECcW3j": {
+    "gallery_grid_jBi48f": {
       "type": "gallery-grid",
       "blocks": {
-        "block_BVdVxP": {
+        "block_CBU4Ke": {
           "type": "block",
           "settings": {
             "image": "shopify://shop_images/su26_marvel_pdp_spidey_1.webp",
-            "url": "shopify://products/le1247set",
+            "url": "https://ontime.com/products/le1247set",
             "open_in_new_tab": false
           }
         },
-        "block_cmEUaB": {
+        "block_fwfqHE": {
           "type": "block",
           "settings": {
             "image": "shopify://shop_images/su26_marvel_pdp_spidey_2.webp",
-            "url": "shopify://products/le1247set",
+            "url": "https://ontime.com/products/le1247set",
             "open_in_new_tab": false
           }
         },
-        "block_JhT68e": {
+        "block_Ryar7t": {
           "type": "block",
           "settings": {
             "image": "shopify://shop_images/su26_marvel_pdp_spidey_3.webp",
-            "url": "shopify://products/le1247set",
+            "url": "https://ontime.com/products/le1247set",
             "open_in_new_tab": false
           }
         }
       },
       "block_order": [
-        "block_BVdVxP",
-        "block_cmEUaB",
-        "block_JhT68e"
+        "block_CBU4Ke",
+        "block_fwfqHE",
+        "block_Ryar7t"
       ],
       "name": "Motivational images",
       "settings": {
@@ -164,7 +164,7 @@
         "card_per_row": "4",
         "card_per_row_mobile": "2",
         "aspect_ratio": "square",
-        "overlay_color": "rgba(0,0,0,.5)",
+        "overlay_color": "#000",
         "container_width": "inherit",
         "offset_top_desktop": 0,
         "offset_bottom_desktop": 0,
@@ -172,7 +172,7 @@
         "offset_bottom_mobile": 0
       }
     },
-    "richtext_acXfY7": {
+    "richtext_diFaaw": {
       "type": "richtext",
       "name": "Rich text",
       "settings": {
@@ -183,6 +183,10 @@
         "enable_read_more": false,
         "read_more_text": "Show more",
         "show_less_text": "Show less",
+        "enable_button": false,
+        "button_text": "Shop Now",
+        "button_url": "",
+        "button_style": "primary",
         "container_width": "inherit",
         "offset_top_desktop": 8,
         "offset_bottom_desktop": 0,
@@ -190,29 +194,29 @@
         "offset_bottom_mobile": 0
       }
     },
-    "gallery_grid_mc7MRC": {
+    "gallery_grid_3WWdmw": {
       "type": "gallery-grid",
       "blocks": {
-        "block_7PYaJj": {
+        "block_e7MPPn": {
           "type": "block",
           "settings": {
             "image": "shopify://shop_images/su26_marvel_pdp_spidey_4_d_dfd5d557-3d29-4cab-8fc9-ade34c4416b6.jpg",
-            "url": "shopify://products/le1247set",
+            "url": "https://ontime.com/products/le1247set",
             "open_in_new_tab": false
           }
         },
-        "block_dmDe8n": {
+        "block_QqwezD": {
           "type": "block",
           "settings": {
             "image": "shopify://shop_images/su26_marvel_pdp_spidey_5.webp",
-            "url": "shopify://products/le1247set",
+            "url": "https://ontime.com/products/le1247set",
             "open_in_new_tab": false
           }
         }
       },
       "block_order": [
-        "block_7PYaJj",
-        "block_dmDe8n"
+        "block_e7MPPn",
+        "block_QqwezD"
       ],
       "name": "Motivational images",
       "settings": {
@@ -220,7 +224,7 @@
         "card_per_row": "2",
         "card_per_row_mobile": "2",
         "aspect_ratio": "square",
-        "overlay_color": "rgba(0,0,0,.5)",
+        "overlay_color": "#000",
         "container_width": "inherit",
         "offset_top_desktop": 0,
         "offset_bottom_desktop": 0,
@@ -228,7 +232,7 @@
         "offset_bottom_mobile": 0
       }
     },
-    "richtext_cp7rVF": {
+    "richtext_rk4NHa": {
       "type": "richtext",
       "name": "Rich text",
       "settings": {
@@ -239,6 +243,10 @@
         "enable_read_more": false,
         "read_more_text": "Show more",
         "show_less_text": "Show less",
+        "enable_button": false,
+        "button_text": "Shop Now",
+        "button_url": "",
+        "button_style": "primary",
         "container_width": "inherit",
         "offset_top_desktop": 8,
         "offset_bottom_desktop": 0,
@@ -246,18 +254,18 @@
         "offset_bottom_mobile": 0
       }
     },
-    "image_with_text_iYcV8A": {
+    "image_with_text_eDLmwy": {
       "type": "image-with-text",
       "blocks": {
-        "logo_qafVeG": {
+        "logo_hjigLB": {
           "type": "logo",
           "settings": {
-            "logo_image": "shopify://shop_images/su26_marvel_icon_hulk.webp"
+            "logo_image": "shopify://shop_images/su26_marvel_icon_hulk_044ee7eb-2a0a-4680-b4a1-8981903d5e1f.webp"
           }
         }
       },
       "block_order": [
-        "logo_qafVeG"
+        "logo_hjigLB"
       ],
       "name": "Image with text",
       "settings": {
@@ -265,13 +273,13 @@
         "text_alignment": "center",
         "enable_animation": false,
         "image": "shopify://shop_images/su26_marvel_sticker_hulk.png",
-        "image_background": "rgba(0,0,0,0)",
+        "image_background": "#ffffff",
         "label": "Automatic Watch",
         "heading": "The Incredible Hulk",
-        "text_content": "<p>HULK, SMASH! Unleash your inner radioactive monster in this larger-than-life automatic.</p>",
+        "text_content": "<p>HULK, SMASH! Unleash your inner radioactive monster in this larger-than-life automatic.</p><p></p>",
         "button_label": "Shop Hulk",
         "button_aria_label": "Button label",
-        "button_url": "shopify://products/le1247set",
+        "button_url": "shopify://products/le1246set",
         "button_type": "secondary-border",
         "container_width": "inherit",
         "offset_top_desktop": 15,
@@ -280,38 +288,38 @@
         "offset_bottom_mobile": 15
       }
     },
-    "gallery_grid_KTUNYN": {
+    "gallery_grid_eUHPHk": {
       "type": "gallery-grid",
       "blocks": {
-        "block_9V6ki3": {
+        "block_MFPqFT": {
           "type": "block",
           "settings": {
-            "image": "shopify://shop_images/su26_marvel_pdp_hulk_1.webp",
-            "url": "shopify://products/le1246set",
+            "image": "shopify://shop_images/su26_marvel_pdp_hulk_1_b4e36cde-f269-4814-93e8-9ce377d747dd.webp",
+            "url": "https://ontime.com/products/le1246set",
             "open_in_new_tab": false
           }
         },
-        "block_iaxWKz": {
+        "block_fhDX4X": {
           "type": "block",
           "settings": {
-            "image": "shopify://shop_images/su26_marvel_pdp_hulk_2.webp",
-            "url": "shopify://products/le1246set",
+            "image": "shopify://shop_images/su26_marvel_pdp_hulk_3_14d7efd8-ff32-40d0-9a3d-0116167c7a72.webp",
+            "url": "https://ontime.com/products/le1246set",
             "open_in_new_tab": false
           }
         },
-        "block_aXgyz8": {
+        "block_qniwgD": {
           "type": "block",
           "settings": {
-            "image": "shopify://shop_images/su26_marvel_pdp_hulk_3.webp",
-            "url": "shopify://products/le1246set",
+            "image": "shopify://shop_images/su26_marvel_pdp_hulk_2_c7b46c62-2abf-42b3-9946-961e2ad93134.webp",
+            "url": "https://ontime.com/products/le1246set",
             "open_in_new_tab": false
           }
         }
       },
       "block_order": [
-        "block_9V6ki3",
-        "block_iaxWKz",
-        "block_aXgyz8"
+        "block_MFPqFT",
+        "block_fhDX4X",
+        "block_qniwgD"
       ],
       "name": "Motivational images",
       "settings": {
@@ -319,7 +327,7 @@
         "card_per_row": "4",
         "card_per_row_mobile": "2",
         "aspect_ratio": "square",
-        "overlay_color": "rgba(0,0,0,.5)",
+        "overlay_color": "#000",
         "container_width": "inherit",
         "offset_top_desktop": 0,
         "offset_bottom_desktop": 0,
@@ -327,47 +335,51 @@
         "offset_bottom_mobile": 0
       }
     },
-    "richtext_XrrHxG": {
+    "richtext_hYHnxA": {
       "type": "richtext",
       "name": "Rich text",
       "settings": {
         "heading": "",
         "subheading": "",
-        "text_content": "<h6><em>The comic book-style packaging features </em>authentic<em> cover art from the marvel comics archive. Inside, find an extra piece of fan flair : A lapel pin of the Hulk facing off against Spider-Man.</em></h6><h6><em>The sleek silhouette is illuminated by lume details to light up the night, complemented by bright accents in Spider-Man's heroic shade of red.</em></h6><h6></h6>",
+        "text_content": "<h6>In a bold show of brawn, Marvel’s The Incredible Hulk appears to smash through the skeletonized dial, revealing the Japanese automatic movement within.</h6><h6>The 46mm stainless steel case echoes Hulk’s savage size, showcasing a multilayered dial and archival Marvel comic art. Lume hands and indexes add a gamma ray glow.</h6><h6>Heads up! Hulk’s fist punches through the graphic display caseback, etched with limited-edition numbering.</h6>",
         "text_alignment": "center",
         "enable_read_more": false,
         "read_more_text": "Show more",
         "show_less_text": "Show less",
+        "enable_button": false,
+        "button_text": "Shop Now",
+        "button_url": "",
+        "button_style": "primary",
         "container_width": "inherit",
         "offset_top_desktop": 8,
         "offset_bottom_desktop": 0,
         "offset_top_mobile": 10,
-        "offset_bottom_mobile": 0
+        "offset_bottom_mobile": 10
       }
     },
-    "gallery_grid_aCGXYG": {
+    "gallery_grid_UD7eQ4": {
       "type": "gallery-grid",
       "blocks": {
-        "block_433fVw": {
+        "block_FiYt76": {
           "type": "block",
           "settings": {
             "image": "shopify://shop_images/su26_marvel_pdp_hulk_4_d_c00dd745-1727-4b59-8e1b-41c8d842a348.jpg",
-            "url": "shopify://products/le1246set",
+            "url": "https://ontime.com/products/le1246set",
             "open_in_new_tab": false
           }
         },
-        "block_QYhJ6L": {
+        "block_qeAVxe": {
           "type": "block",
           "settings": {
             "image": "shopify://shop_images/su26_marvel_pdp_hulk_5.webp",
-            "url": "shopify://products/le1246set",
+            "url": "https://ontime.com/products/le1246set",
             "open_in_new_tab": false
           }
         }
       },
       "block_order": [
-        "block_433fVw",
-        "block_QYhJ6L"
+        "block_FiYt76",
+        "block_qeAVxe"
       ],
       "name": "Motivational images",
       "settings": {
@@ -375,7 +387,7 @@
         "card_per_row": "2",
         "card_per_row_mobile": "2",
         "aspect_ratio": "square",
-        "overlay_color": "rgba(0,0,0,.5)",
+        "overlay_color": "BLACK",
         "container_width": "inherit",
         "offset_top_desktop": 0,
         "offset_bottom_desktop": 0,
@@ -383,7 +395,7 @@
         "offset_bottom_mobile": 0
       }
     },
-    "richtext_npNrWi": {
+    "richtext_Lrcn6f": {
       "type": "richtext",
       "name": "Rich text",
       "settings": {
@@ -394,14 +406,18 @@
         "enable_read_more": false,
         "read_more_text": "Show more",
         "show_less_text": "Show less",
+        "enable_button": false,
+        "button_text": "Shop Now",
+        "button_url": "",
+        "button_style": "primary",
         "container_width": "inherit",
-        "offset_top_desktop": 8,
-        "offset_bottom_desktop": 0,
-        "offset_top_mobile": 10,
-        "offset_bottom_mobile": 0
+        "offset_top_desktop": 15,
+        "offset_bottom_desktop": 15,
+        "offset_top_mobile": 15,
+        "offset_bottom_mobile": 15
       }
     },
-    "richtext_zGaRgk": {
+    "richtext_HxCYTV": {
       "type": "richtext",
       "name": "Rich text",
       "settings": {
@@ -412,27 +428,31 @@
         "enable_read_more": false,
         "read_more_text": "Show more",
         "show_less_text": "Show less",
+        "enable_button": false,
+        "button_text": "Shop Now",
+        "button_url": "",
+        "button_style": "primary",
         "container_width": "inherit",
-        "offset_top_desktop": 15,
-        "offset_bottom_desktop": 15,
-        "offset_top_mobile": 15,
-        "offset_bottom_mobile": 15
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
       }
     }
   },
   "order": [
     "default-page",
-    "slideshow_xaPc6m",
-    "image_with_text_CN8Tw3",
-    "gallery_grid_ECcW3j",
-    "richtext_acXfY7",
-    "gallery_grid_mc7MRC",
-    "richtext_cp7rVF",
-    "image_with_text_iYcV8A",
-    "gallery_grid_KTUNYN",
-    "richtext_XrrHxG",
-    "gallery_grid_aCGXYG",
-    "richtext_npNrWi",
-    "richtext_zGaRgk"
+    "slideshow_CxgCrq",
+    "image_with_text_fnytkf",
+    "gallery_grid_jBi48f",
+    "richtext_diFaaw",
+    "gallery_grid_3WWdmw",
+    "richtext_rk4NHa",
+    "image_with_text_eDLmwy",
+    "gallery_grid_eUHPHk",
+    "richtext_hYHnxA",
+    "gallery_grid_UD7eQ4",
+    "richtext_Lrcn6f",
+    "richtext_HxCYTV"
   ]
 }

@@ -473,6 +473,8 @@
       endif
 
     %}
+
+{%- comment -%} Free product logic for collection metafields {%- endcomment -%}
 {% assign free_product = null %}
 
 {% for collection in product.collections %}
@@ -495,18 +497,20 @@
   {%- if product != blank %}
     data-existing-product
   {% endif %}
-   data-free-collection-product-variant-id="{{ free_product | remove: 'gid://shopify/ProductVariant/' }}"
+  data-free-collection-product-variant-id="{{ free_product | remove: 'gid://shopify/ProductVariant/' }}"
   data-free-variant-price="{{ product.selected_or_first_available_variant.price | money_without_currency }}"
   data-vendor="{{ product.vendor | escape }}"
   data-product-tags="{{ product.tags | join: ',' }}"
 >
   <div class="product-card__main">
-    {% if promotional_tag %}
+    <div class="product-card__badges">
+      {% if promotional_tag %}
       <span class="promotional-badge" style="background-color: {{promotional_tag_color}};">{{ promotional_tag }}</span>
     {% endif %}
     {% if current_collection_promotional_tag %}
       <span class=" current-collection-promotional-badge " style="background-color: {{current_collection_promotional_tag_color}};">{{ current_collection_promotional_tag }}</span>
     {% endif %}
+    </div>
     {% assign badge_labels = product.metafields.custom.badge_images %}
     {% assign is_product_have_labels = false %}
 
@@ -659,7 +663,7 @@
           {%- if product.available -%}
             {%- if settings.product_card_buttons_type == 'icon' -%}
               <button
-                class="product-card__quick-view-button js-product-card-quick-view-button"
+                class="product-card__quick-view-button js-product-card-quick-view-button {% if product.tags contains 'Free_Gift' %}is-hidden {% endif %}"
                 data-product-card-handle="{{- product.handle -}}"
                 {%- if product.has_only_default_variant == false -%}
                   aria-label="{{- 'products.product_card.open_quick_view' | t | escape -}}"
@@ -720,11 +724,17 @@
             class="click-collect-badge is-hidden"
             data-collect-sku="{{ product.selected_or_first_available_variant.sku }}"
           >
+          {% comment %} Click & Collect {% endcomment %}
         {{ 'products.product.click_and_collect' | t }}
           </span>
         {% endif %}
       </div>
     {% endif %}
+     <!-- Start of Judge.me code -->
+    <div style='{{ jm_style }}' class='jdgm-widget jdgm-preview-badge' data-id='{{ product.id }}' data-auto-install='false'>
+        {{ product.metafields.judgeme.badge }}
+    </div>
+    <!-- End of Judge.me code -->
     <a class="focus-visible-outline product-card__title" href="{{ product.url }}">
       {%- if product != blank -%}
         {{- product.title -}}

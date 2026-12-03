@@ -8,9 +8,13 @@
  * ------------------------------------------------------------
  */
 {
-  "parent": "index.json",
-  "context": {
-    "market": "kw"
+  "sections": {
+    "default-page": {
+      "type": "page-template",
+      "settings": {}
+    }
   },
-  "sections": {}
+  "order": [
+    "default-page"
+  ]
 }

@@ -272,6 +272,9 @@
 				data-preorder
 			{% endif %}
 			type="submit"
+			{% if is_free_gift %}
+				data-free-gift
+			{% endif %}
 			{%- if is_free_gift or product.selected_or_first_available_variant.available == false -%}
 				disabled
 			{%- endif -%}
@@ -289,7 +292,7 @@
 			{%- endif -%}
 		</button>
 
-		{%- if quick_view_enable_buy_it_now -%}
+		{%- if quick_view_enable_buy_it_now and is_free_gift == false -%}
 			<div class="additional-checkout-buttons">
 				{{- form | payment_button  -}}
 			</div>

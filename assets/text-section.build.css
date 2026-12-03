@@ -37,6 +37,10 @@
   position: relative;
   margin-top: 12px;
 }
+.text-section .text-section__button {
+  display: inline-block;
+  margin-top: 24px;
+}
 .text-section .text-section__read-more-button .icon {
   width: 16px;
   height: 16px;
@@ -63,5 +67,8 @@
   }
   .text-section .text-section__read-more-button {
     margin-top: 38px;
+  }
+  .text-section .text-section__button {
+    margin-top: 32px;
   }
 }

@@ -1,0 +1,163 @@
+{%- comment -%}
+  Section: Gifting options
+  Styles live in assets/gifting-options.css; only per-section values are set below.
+{%- endcomment -%}
+
+{{ 'gifting-options.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign cols_desktop = section.settings.columns_desktop
+  assign cols_mobile = section.settings.columns_mobile
+  assign cols_tablet = cols_desktop
+  if cols_tablet > 3
+    assign cols_tablet = 3
+  endif
+
+  assign size_desktop = 100.0 | divided_by: cols_desktop | ceil
+  assign size_tablet = 100.0 | divided_by: cols_tablet | ceil
+  assign size_mobile = 100.0 | divided_by: cols_mobile | ceil
+  assign image_sizes = '(min-width: 990px) ' | append: size_desktop | append: 'vw, (min-width: 750px) ' | append: size_tablet | append: 'vw, ' | append: size_mobile | append: 'vw'
+
+  assign container = section.settings.container_width
+  if container == 'inherit'
+    assign container = settings.container_width
+  endif
+-%}
+
+{%- style -%}
+  #sbr-{{ section.id }} {
+    --sbr-bg: {{ section.settings.bg_color }};
+    --sbr-text: {{ section.settings.text_color }};
+    --sbr-tile-bg: {{ section.settings.tile_bg }};
+    --sbr-radius: {{ section.settings.radius }}px;
+    --sbr-cols: {{ cols_desktop }};
+    --sbr-cols-mobile: {{ cols_mobile }};
+    --sbr-ratio: {{ section.settings.image_ratio }};
+    --sbr-container: {{ container }};
+    --sbr-pt: {{ section.settings.padding_top }}px;
+    --sbr-pb: {{ section.settings.padding_bottom }}px;
+  }
+{%- endstyle -%}
+
+<section id="sbr-{{ section.id }}" class="sbr">
+  <div class="sbr__inner">
+    {%- if section.settings.title != blank -%}
+      <div class="sbr__heading">
+        <span class="sbr__line"></span>
+        <h2 class="sbr__title">{{ section.settings.title | escape }}</h2>
+        <span class="sbr__line"></span>
+      </div>
+    {%- endif -%}
+
+    <div class="sbr__grid">
+      {%- for block in section.blocks -%}
+        {%- liquid
+          assign col = block.settings.collection
+          assign img = block.settings.image
+          if img == blank and col != blank
+            assign img = col.image
+            if img == blank and col.products.first
+              assign img = col.products.first.featured_image
+            endif
+          endif
+
+          assign label = block.settings.label
+          if label == blank and col != blank
+            assign label = col.title
+          endif
+
+          assign url = block.settings.custom_link
+          if url == blank and col != blank
+            assign url = col.url
+          endif
+        -%}
+
+        {%- comment -%} Skip tiles with nowhere to go on the live store; keep them visible in the theme editor. {%- endcomment -%}
+        {%- if url != blank or request.design_mode -%}
+          <a class="sbr__tile" href="{{ url | default: '#' }}" {{ block.shopify_attributes }}>
+            <div class="sbr__media">
+              {%- if img != blank -%}
+                {{
+                  img
+                  | image_url: width: 800
+                  | image_tag: loading: 'lazy', widths: '300, 400, 600, 800', sizes: image_sizes, alt: ''
+                }}
+              {%- else -%}
+                {{ 'collection-1' | placeholder_svg_tag: 'sbr__placeholder' }}
+              {%- endif -%}
+            </div>
+            <div class="sbr__label">
+              <span class="sbr__name">{{ label }}</span>
+              <span class="sbr__arrow" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Gifting options",
+  "tag": "section",
+  "class": "section",
+  "max_blocks": 12,
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title", "default": "Shop by Recipient" },
+    { "type": "header", "content": "Layout" },
+    {
+      "type": "select", "id": "container_width", "label": "Container width", "default": "1432px",
+      "options": [
+        { "value": "1432px", "label": "Default - 1400px" },
+        { "value": "1952px", "label": "Large - 1920px" },
+        { "value": "100%", "label": "Full width" },
+        { "value": "inherit", "label": "Inherit of general setting" }
+      ]
+    },
+    { "type": "range", "id": "columns_desktop", "min": 1, "max": 6, "step": 1, "label": "Columns (desktop)", "info": "Tablet shows at most 3. Fewer blocks than columns are centered.", "default": 5 },
+    { "type": "range", "id": "columns_mobile", "min": 1, "max": 3, "step": 1, "label": "Columns (mobile)", "default": 2 },
+    {
+      "type": "select", "id": "image_ratio", "label": "Image ratio", "default": "1 / 0.85",
+      "options": [
+        { "value": "1 / 1", "label": "Square" },
+        { "value": "1 / 0.85", "label": "Landscape (slight)" },
+        { "value": "4 / 5", "label": "Portrait" }
+      ]
+    },
+    { "type": "range", "id": "radius", "min": 0, "max": 32, "step": 2, "unit": "px", "label": "Corner radius", "default": 18 },
+    { "type": "header", "content": "Colors" },
+    { "type": "color", "id": "bg_color", "label": "Section background", "default": "#faf5f1" },
+    { "type": "color", "id": "tile_bg", "label": "Tile background", "default": "#eadccf" },
+    { "type": "color", "id": "text_color", "label": "Text", "default": "#4a2c1d" },
+    { "type": "header", "content": "Spacing" },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 100, "step": 4, "unit": "px", "label": "Top padding", "default": 36 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 100, "step": 4, "unit": "px", "label": "Bottom padding", "default": 36 }
+  ],
+  "blocks": [
+    {
+      "type": "collection_tile",
+      "name": "Collection tile",
+      "settings": [
+        { "type": "collection", "id": "collection", "label": "Collection" },
+        { "type": "image_picker", "id": "image", "label": "Custom image", "info": "Optional. Leave empty to use the collection image." },
+        { "type": "text", "id": "label", "label": "Label", "info": "Optional. Defaults to the collection title." },
+        { "type": "url", "id": "custom_link", "label": "Custom link", "info": "Optional. Defaults to the collection link." }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Gifting options",
+      "blocks": [
+        { "type": "collection_tile" },
+        { "type": "collection_tile" },
+        { "type": "collection_tile" },
+        { "type": "collection_tile" }
+      ]
+    }
+  ]
+}
+{% endschema %}

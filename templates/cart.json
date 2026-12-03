@@ -9,8 +9,71 @@
  */
 {
   "sections": {
+    "1762417121c7675b6c": {
+      "type": "apps",
+      "settings": {
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
     "cart-template": {
       "type": "cart-template",
+      "blocks": {
+        "collection_promotion_FyDkPn": {
+          "type": "collection_promotion",
+          "settings": {
+            "collection": "buy-2-get-1-free",
+            "vendor_name": "TORRI",
+            "quantity_threshold": 2,
+            "gift_products": [
+              "dcxw00591100",
+              "dcer02233200",
+              "dcnl02273100",
+              "dcbr02163100"
+            ]
+          }
+        },
+        "collection_promotion_nDKip3": {
+          "type": "collection_promotion",
+          "settings": {
+            "collection": "own-brands-promo",
+            "vendor_name": "TORRI",
+            "quantity_threshold": 1,
+            "gift_products": [
+              "dcxw00591100",
+              "dcer02233200",
+              "dcnl02273100",
+              "dcbr02163100"
+            ]
+          }
+        },
+        "vendor-police": {
+          "type": "vendor_promotion",
+          "name": "POLICE Vendor promotion",
+          "settings": {
+            "vendor_name": "POLICE",
+            "tier1_threshold": 100,
+            "tier1_products": [
+              "pevcm0000201-gwp",
+              "pevcm0000204-gwp",
+              "pevcm0000203-gwp"
+            ],
+            "tier2_threshold": 200,
+            "tier2_products": [
+              "pevcp0000301-gwp"
+            ],
+            "tier3_products": []
+          }
+        }
+      },
+      "block_order": [
+        "collection_promotion_FyDkPn",
+        "collection_promotion_nDKip3",
+        "vendor-police"
+      ],
       "settings": {
         "heading": "Shopping cart",
         "order_summary_heading": "Order Summary",
@@ -21,7 +84,7 @@
         "congratulatory_message": "You have free shipping",
         "bar_color": "#e9e9e9",
         "fill_color": "#4d71f9",
-        "free_gift_heading": "",
+        "free_gift_heading": "You've unlocked a free gift! Choose one:",
         "free_gift_visible_count": 3,
         "offset_top_desktop": 40,
         "offset_bottom_desktop": 40,
@@ -35,15 +98,18 @@
         "heading": "Featured products",
         "product_list": [
           "men-luciano-silver-watch",
-          "tor150",
-          "tor156",
-          "tor086",
-          "tor149",
-          "tor143",
-          "men-salvini-brown-watch"
+          "tor145",
+          "tor174",
+          "tor155",
+          "tor154",
+          "men-salvini-black-watch",
+          "agw-301004",
+          "agw-293003",
+          "tor189",
+          "tor194"
         ],
-        "products_in_row": "3",
-        "banner_image": "shopify://shop_images/Jewelry.jpg",
+        "products_in_row": "4",
+        "banner_image": "shopify://shop_images/Jewelry_69669961-7ae4-4285-a4c6-42ea564a474f.jpg",
         "banner_heading": "Shop",
         "banner_subheading": "Our Favorites",
         "button_label": "Shop Now",
@@ -65,6 +131,7 @@
     }
   },
   "order": [
+    "1762417121c7675b6c",
     "cart-template",
     "featured-products"
   ]

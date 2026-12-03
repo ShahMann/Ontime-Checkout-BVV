@@ -14,16 +14,16 @@
       "settings": {
         "enable_heading": false,
         "enable_content": true,
-        "offset_top_desktop": 40,
-        "offset_bottom_desktop": 40,
+        "offset_top_desktop": 0,
+        "offset_bottom_desktop": 0,
         "offset_top_mobile": 25,
         "offset_bottom_mobile": 25
       }
     },
-    "slideshow_eeeiqN": {
+    "slideshow_UVkqmT": {
       "type": "slideshow",
       "blocks": {
-        "image_PXzp6c": {
+        "image_MbxQNV": {
           "type": "image",
           "settings": {
             "image_desktop": "shopify://shop_images/rawa-pd70w1g3vwxdxazreneg5z9tdd8ac7p2.png",
@@ -41,7 +41,7 @@
             "second_open_in_new_tab": false,
             "text_alignment_inside_block": "left",
             "content_alignment": "slideshow__slide-content--left",
-            "vertical_content_alignment": "slideshow__slide-content--middle",
+            "vertical_content_alignment": "slideshow__slide-content--bottom",
             "background_color": "#757575",
             "background_content": "",
             "heading_color": "#ffffff",
@@ -59,7 +59,7 @@
         }
       },
       "block_order": [
-        "image_PXzp6c"
+        "image_MbxQNV"
       ],
       "name": "Slideshow",
       "settings": {
@@ -90,7 +90,7 @@
         "offset_bottom_mobile": 25
       }
     },
-    "richtext_8e3qFy": {
+    "richtext_RaeBLh": {
       "type": "richtext",
       "name": "Rich text",
       "settings": {
@@ -101,6 +101,10 @@
         "enable_read_more": false,
         "read_more_text": "Show more",
         "show_less_text": "Show less",
+        "enable_button": true,
+        "button_text": "Shop Now",
+        "button_url": "shopify://collections/torri",
+        "button_style": "primary",
         "container_width": "inherit",
         "offset_top_desktop": 40,
         "offset_bottom_desktop": 40,
@@ -108,7 +112,27 @@
         "offset_bottom_mobile": 25
       }
     },
-    "image_with_text_ydMzMY": {
+    "featured_blog_6iwLy3": {
+      "type": "featured-blog",
+      "name": "Featured blog",
+      "settings": {
+        "blog": "news",
+        "heading": "Featured Blogs",
+        "small_articles_heading": "Latest News",
+        "big_post_color": "#fff",
+        "big_post_color_secondary": "#9d9d9d",
+        "big_post_background": "rgba(0, 0, 0, 0.4)",
+        "big_post_tag_color": "#000",
+        "big_post_tag_background": "#fff",
+        "enable_content_glass_effect": true,
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_WqmqxW": {
       "type": "image-with-text",
       "name": "Image with text",
       "settings": {
@@ -116,7 +140,7 @@
         "text_alignment": "center",
         "enable_animation": false,
         "image": "shopify://shop_images/rawa-pd75bw838crxyxtvwwja5k67218afdgd.png",
-        "image_background": "rgba(0,0,0,0)",
+        "image_background": "#FFFFFF",
         "label": "",
         "heading": "Crafted to Shine, Designed to Inspire",
         "text_content": "<p><br/>Discover jewelry designed to inspire confidence and elevate every look. Our collection blends contemporary elegance with timeless craftsmanship, offering pieces that effortlessly transition from everyday wear to life's most special occasions. Whether you're searching for subtle sparkle or bold sophistication, you'll find jewelry that reflects your unique style and personality.<br/><br/><br/><br/></p>",
@@ -131,7 +155,7 @@
         "offset_bottom_mobile": 25
       }
     },
-    "image_with_text_QcVEtj": {
+    "image_with_text_3DXbAC": {
       "type": "image-with-text",
       "name": "Image with text",
       "settings": {
@@ -139,7 +163,7 @@
         "text_alignment": "center",
         "enable_animation": false,
         "image": "shopify://shop_images/rawa-pd7c44w13tpcvqj5mcm41qa89h8af16s.png",
-        "image_background": "rgba(0,0,0,0)",
+        "image_background": "#FFFFFF",
         "label": "",
         "heading": "Minimalism, Masterfully Crafted.",
         "text_content": "<p>Discover a collection of minimalist men's watches where timeless design meets modern sophistication. Featuring refined dials that transition seamlessly from classic round to distinctive hexagonal shapes, each timepiece is crafted to make a subtle yet lasting impression. Finished in versatile, understated colors, these watches are designed to complement every wardrobe and every occasion with effortless elegance. Precision craftsmanship, clean aesthetics, and enduring quality come together in a collection created for the modern gentleman. Backed by a <strong>5-year warranty</strong>, each watch is a statement of confidence, reliability, and timeless style—made to be worn and admired for years to come.<br/><br/></p>",
@@ -154,7 +178,30 @@
         "offset_bottom_mobile": 25
       }
     },
-    "image_with_text_q6egzt": {
+    "image_with_text_HVkHjX": {
+      "type": "image-with-text",
+      "name": "Image with text",
+      "settings": {
+        "image_position": "right",
+        "text_alignment": "center",
+        "enable_animation": false,
+        "image": "shopify://shop_images/rawa-pd74777ar3ndqt2krqp0b222e98aewr7.png",
+        "image_background": "#FFFFFF",
+        "label": "",
+        "heading": "Complete Your Signature Look",
+        "text_content": "<p><br/>Elevate your look with cufflinks that embody timeless sophistication and exceptional craftsmanship. Our collection features beautifully designed pieces that blend classic elegance with modern style, making them the perfect finishing touch for formal occasions, business attire, and special celebrations. Thoughtfully crafted with premium materials and refined detailing, each pair is designed to express confidence, individuality, and impeccable taste. Whether you're dressing for an important event or searching for a meaningful gift, our cufflinks add a distinctive touch of luxury to every outfit.<br/><br/></p>",
+        "button_label": "CUFFLINKS",
+        "button_aria_label": "Button label",
+        "button_url": "shopify://collections/torri-cufflinks",
+        "button_type": "secondary-border",
+        "container_width": "inherit",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    },
+    "image_with_text_QMjN9R": {
       "type": "image-with-text",
       "name": "Image with text",
       "settings": {
@@ -162,7 +209,7 @@
         "text_alignment": "center",
         "enable_animation": false,
         "image": "shopify://shop_images/image-pd71sfc7dbrtgv02yjcxazq9bx8adw3k.png",
-        "image_background": "rgba(0,0,0,0)",
+        "image_background": "#FFFFFF",
         "label": "",
         "heading": "Luxury in Every Second",
         "text_content": "<p>A statement of refined luxury, this exquisitely crafted timepiece features a distinctive dial that perfectly balances the elegance of a square with the graceful proportions of a rectangle. Its minimalist design highlights clean lines, exceptional craftsmanship, and timeless sophistication, making it a versatile companion for both formal occasions and everyday refinement. Designed for those who appreciate understated prestige, every detail reflects precision, style, and enduring quality. Backed by a <strong>5-year warranty</strong>, this watch is more than a timepiece—it's an investment in lasting elegance and impeccable craftsmanship.<br/><br/></p>",
@@ -176,59 +223,16 @@
         "offset_top_mobile": 25,
         "offset_bottom_mobile": 25
       }
-    },
-    "image_with_text_3PfeCB": {
-      "type": "image-with-text",
-      "name": "Image with text",
-      "settings": {
-        "image_position": "right",
-        "text_alignment": "center",
-        "enable_animation": false,
-        "image": "shopify://shop_images/rawa-pd74777ar3ndqt2krqp0b222e98aewr7.png",
-        "image_background": "rgba(0,0,0,0)",
-        "label": "",
-        "heading": "Complete Your Signature Look",
-        "text_content": "<p><br/>Elevate your look with cufflinks that embody timeless sophistication and exceptional craftsmanship. Our collection features beautifully designed pieces that blend classic elegance with modern style, making them the perfect finishing touch for formal occasions, business attire, and special celebrations. Thoughtfully crafted with premium materials and refined detailing, each pair is designed to express confidence, individuality, and impeccable taste. Whether you're dressing for an important event or searching for a meaningful gift, our cufflinks add a distinctive touch of luxury to every outfit.<br/><br/></p>",
-        "button_label": "SHOP THE COLLECTION",
-        "button_aria_label": "Button label",
-        "button_url": "shopify://collections/torri-cufflinks",
-        "button_type": "secondary-border",
-        "container_width": "inherit",
-        "offset_top_desktop": 40,
-        "offset_bottom_desktop": 40,
-        "offset_top_mobile": 25,
-        "offset_bottom_mobile": 25
-      }
-    },
-    "featured_blog_wpDDqp": {
-      "type": "featured-blog",
-      "name": "Featured blog",
-      "settings": {
-        "blog": "news",
-        "heading": "Featured blogs",
-        "small_articles_heading": "Latest News",
-        "big_post_color": "#fff",
-        "big_post_color_secondary": "#9d9d9d",
-        "big_post_background": "rgba(0, 0, 0, 0.4)",
-        "big_post_tag_color": "#000",
-        "big_post_tag_background": "#fff",
-        "enable_content_glass_effect": true,
-        "container_width": "inherit",
-        "offset_top_desktop": 40,
-        "offset_bottom_desktop": 40,
-        "offset_top_mobile": 25,
-        "offset_bottom_mobile": 25
-      }
     }
   },
   "order": [
     "default-page",
-    "slideshow_eeeiqN",
-    "richtext_8e3qFy",
-    "image_with_text_ydMzMY",
-    "image_with_text_QcVEtj",
-    "image_with_text_q6egzt",
-    "image_with_text_3PfeCB",
-    "featured_blog_wpDDqp"
+    "slideshow_UVkqmT",
+    "richtext_RaeBLh",
+    "image_with_text_WqmqxW",
+    "image_with_text_3DXbAC",
+    "image_with_text_QMjN9R",
+    "image_with_text_HVkHjX",
+    "featured_blog_6iwLy3"
   ]
 }

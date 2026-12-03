@@ -84,7 +84,7 @@
     <li>
       {%- if first_level_link.links != blank or has_megamenu == true -%}
         <button
-          class="header-mobile__menu-item js-mobile-header-menu-toggler {{ item_class_highlighted }}{% if sale_navigation_item %} sale-menu-item{% endif %}"
+          class="header-mobile__menu-item redirect_{{ first_level_link.title | downcase }} js-mobile-header-menu-toggler {{ item_class_highlighted }}{% if sale_navigation_item %} sale-menu-item{% endif %}"
           type="button"
           data-target="headerMobileMenu:{{- menu_id -}}-{{- menu.handle -}}-{{ forloop.index }}-{{- first_level_link.title | handleize -}}"
           aria-controls="headerMobileMenu:{{- menu_id -}}-{{- menu.handle -}}-{{ forloop.index }}-{{- first_level_link.title | handleize -}}"
@@ -360,3 +360,17 @@
     </li>
   {%- endfor -%}
 </ul>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const giftingElement = document.querySelector('.redirect_gifting');
+
+  if (giftingElement && window.innerWidth < 1200) {
+    giftingElement.classList.remove('js-mobile-header-menu-toggler');
+
+    giftingElement.addEventListener('click', function (event) {
+      event.preventDefault();
+      window.location.href = '/collections/ontime-gifting';
+    });
+  }
+});
+</script>

@@ -59,6 +59,7 @@
         },
         "quantity": {
           "type": "quantity",
+          "disabled": true,
           "settings": {
             "position": "third_column",
             "offset_top_desktop": 16,
@@ -81,7 +82,7 @@
           "type": "sales_point",
           "settings": {
             "position": "third_column",
-            "sales_point_text": "Secure your spot and pre-order the new <strong>PAN AM x D1 Milano Watch</strong> today. Crafted with precision, built for elegance, and designed to elevate every moment. Limited quantities available—reserve yours before they’re gone.",
+            "sales_point_text": "The limited-edition watch. Pre-Order and collect in store on the 25th September",
             "offset_top_desktop": 16,
             "offset_bottom_desktop": 16,
             "offset_top_mobile": 8,
@@ -102,6 +103,23 @@
             "offset_bottom_mobile": 8,
             "show_back_in_stock": false,
             "show_price_drop": false
+          }
+        },
+        "price_match": {
+          "type": "price_match",
+          "settings": {
+            "position": "third_column",
+            "button_label": "Found it cheaper? Request for a price match",
+            "heading": "Request for a price match",
+            "description": "<p>Seen this product for less at another authorized retailer? Send us the details and our team will get back to you.</p>",
+            "terms_page": "",
+            "success_message": "Thank you! We have received your price match request and our team will contact you shortly.",
+            "submit_button_label": "Submit request",
+            "button_style": "secondary",
+            "offset_top_desktop": 16,
+            "offset_bottom_desktop": 16,
+            "offset_top_mobile": 8,
+            "offset_bottom_mobile": 8
           }
         },
         "pickup_availability": {
@@ -137,6 +155,7 @@
         },
         "complementary": {
           "type": "complementary",
+          "disabled": true,
           "settings": {
             "position": "first_column",
             "heading": "You May Also Like",
@@ -156,10 +175,12 @@
         "price",
         "sales_point",
         "add_to_cart",
+        "price_match",
         "pickup_availability",
         "drawers",
         "complementary"
       ],
+      "custom_css": [],
       "settings": {
         "is_zoom_enabled": true,
         "show_arrows_mobile": true,
@@ -168,7 +189,7 @@
         "media_height": "full_size",
         "stacked_smooth_scroll": true,
         "is_enable_media_scroller": false,
-        "product_layout": "three_columns",
+        "product_layout": "two_columns",
         "show_taxes_included": true,
         "show_pay_installments": true,
         "show_sticky_add_to_cart": false,
@@ -189,6 +210,7 @@
     },
     "product-recommendations": {
       "type": "product-recommendations",
+      "disabled": true,
       "settings": {
         "heading": "Recommendations",
         "products_to_show": 4,

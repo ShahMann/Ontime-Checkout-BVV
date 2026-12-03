@@ -3,32 +3,39 @@
 <div class="store-locator-container page-width">
     <h1 class="heading">{{ 'general.ontime_stores' | t }}</h1>
     <div class="country-selector">
-        <div id="kwt">
+        <div id="iraq">
+            {{ 'general.countries.iraq' | t }}
+        </div>
+        <div id="kwt" class="active-button">
             {{ 'general.countries.kuwait' | t }}
         </div>
-        <div id="ksa" class="active-button">
+        <div id="ksa">
             {{ 'general.countries.saudi_arabia' | t }}
         </div>
         <div id="uae">
             {{ 'general.countries.uae' | t }}
         </div>
-        <div id="iraq">
-            {{ 'general.countries.iraq' | t }}
-        </div>
     </div>
-    {% comment %} <img src="https://cdn.shopify.com/s/files/1/0777/8195/8960/files/Saudi_national_day_Desktoop_Website_1750x500_en.webp?v=1726574077" alt="" class="banner-image"> {% endcomment %}
-    <img src="https://cdn.shopify.com/s/files/1/0755/0671/2868/files/ontime-store.jpg?v=1688455510" alt="" class="banner-image">
+    <img src="https://cdn.shopify.com/s/files/1/0755/0671/2868/files/ontime-store.jpg?v=1688455510" alt="Ontime" class="banner-image" />
 </div>
 
-
 <div id="kwt-stores" class="page-width stores-container">
+
     <div class="store-item">
         <div class="name">ONTIME PLUS MARINA MALL</div>
         <div class="location">311-Ontime Plus Marina Mall,Building Ontime Plus Marina, ,Block - 9,Salmiya</div>
         <div class="opening-time">10:00 AM - 10:00 PM</div>
         <a class="phone-number" href="tel:+96525763084">+965-25763084</a>
-        <a class="google-maps button button--secondary" target="_blank" href="https://www.google.com/maps/place/ONTIME+Plus/@29.3397537,48.0657159,17z/data=!3m1!4b1!4m6!3m5!1s0x3fcf9d9a268c4f07:0xb483b0cd1cadac89!8m2!3d29.3397537!4d48.0657159!16s%2Fg%2F11b5phnd6c?authuser=0&hl=en">Directions</a>
+        <a class="google-maps button button--secondary" target="_blank" href="https://maps.app.goo.gl/NnahUVxNLV3R2ddx5?g_st=ic">Directions</a>
     </div>
+    
+        <div class="store-item">
+            <div class="name">ONTIME OUTLET CITY CENTER SALMIYA</div>
+            <div class="location">Building ONTIME CITY CENTER,BLOCK-7, SALMIYA, HAWALLI-GOVERNORATE</div>
+            <div class="opening-time">10:00 AM - 10:00 PM</div>
+        {% comment %} <a class="phone-number" href="tel:+96525763084">+965-25763084</a> {% endcomment %}
+            <a class="google-maps button button--secondary" target="_blank" href="https://maps.app.goo.gl/eEyXj21mu59oVF2Z9?g_st=ic">Directions</a>
+        </div>
     {% comment %} <div class="store-item">
         <div class="name">ONTIME YARMOUK COOP</div>
         <div class="location">Ontime Yarmouk Coop,Building Ontime Yarmouk Coop, ,Block - 3,Shuwaikh-Industrial-Area</div>
@@ -162,9 +169,10 @@
         <div class="name">Ontime 360 Expansion</div>
         <div class="location">375-Onitme New Expansion,Building Dkny 360 Expansion, ,0,Zahra</div>
         <div class="opening-time">10:00 AM - 10:00 PM</div>
-        <a class="phone-number" href="tel:+96525309619">+965-25309619</a>
+        <a class="phone-number" href="tel:+96522061508">+965-22061508</a>
         <a class="google-maps button button--secondary" target="_blank" href="https://maps.app.goo.gl/uwpExHSDQxnsXwfPA">Directions</a>
     </div>
+
     <div class="store-item">
         <div class="name">Ontime Jewels</div>
         <div class="location">ONTIME JEWELS 360 OLD PHASE,Next to Eye Boutique, below Cinescape & the Food Court, BLOCK-8,ZAHRA</div>
@@ -172,7 +180,8 @@
         <a class="phone-number" href="tel:+96522061507">+965-22061507</a>
         <a class="google-maps button button--secondary" target="_blank" href="https://maps.app.goo.gl/wwGsDnsWxdxCew5j7">Directions</a>
     </div>
-    
+
+
     <div class="store-item">
         <div class="name">Ontime New Concept - Avenues Ph2</div>
         <div class="location">377-Ontime Plus The Avenues Phase-Ii,Building Max And Co The Avenues Phase-Ii, ,Block - 5,Rai</div>
@@ -563,13 +572,6 @@
         <a class="phone-number" href="tel:+971067480441">+971-067480441</a>
         <a class="google-maps button button--secondary" target="_blank" href="https://www.google.com/maps/place/ON+TIME/@25.3987635,55.4756813,17z/data=!4m6!3m5!1s0x3e5f58126be2a5ef:0xc2da8db2b58a0502!8m2!3d25.3987587!4d55.4782562!16s%2Fg%2F11cn9dd7nr?entry=ttu">Directions</a>
     </div>
-    <div class="store-item">
-        <div class="name">ONTIME DUBAI OUTLET MALL</div>
-        <div class="location">3024-Ontime, Madinat Hind 1, Dubai Outlet Mall, Dubai</div>
-        <div class="opening-time">10:00 AM - 10:00 PM</div>
-        <a class="phone-number" href="tel:+971042147999">+971-042147999</a>
-        <a class="google-maps button button--secondary" target="_blank" href="https://www.google.com/maps?cid=2900643657694469463">Directions</a>
-    </div>
 </div>
 
 <div id="iraq-stores" class="page-width stores-container">
@@ -603,7 +605,7 @@
     var ae_button = document.getElementById("uae");
     var iraq_button = document.getElementById("iraq");
     
-    function default_sa(){
+    function default_kuwait(){
         kw_stores_list = document.getElementById("kwt-stores");
         sa_stores_list = document.getElementById("ksa-stores");
         ae_stores_list = document.getElementById("uae-stores");
@@ -615,12 +617,12 @@
         iraq_stores_list.style.display = "none";
 
         iraq_button.classList.remove("active-button")
-        sa_button.classList.add("active-button");
-        kw_button.classList.remove("active-button");
+        sa_button.classList.remove("active-button");
+        kw_button.classList.add("active-button");
         ae_button.classList.remove("active-button");
     };
 
-    default_sa();
+    default_kuwait();
 
     kw_button.addEventListener("click", () => {
         kw_stores_list = document.getElementById("kwt-stores");

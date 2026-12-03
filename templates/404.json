@@ -8,14 +8,24 @@
  * ------------------------------------------------------------
  */
 {
-	"sections": {
-		"404": {
-			"type": "404-template",
-			"settings": {
-			}
-		}
-	},
-	"order": [
-		"404"
-	]
+  "sections": {
+    "404": {
+      "type": "404-template",
+      "settings": {
+        "heading": "OOPS! PAGE NOT FOUND",
+        "text": "",
+        "button_text": "Go to home page",
+        "button_url": "/",
+        "button_style": "secondary",
+        "menu": "",
+        "offset_top_desktop": 40,
+        "offset_bottom_desktop": 40,
+        "offset_top_mobile": 25,
+        "offset_bottom_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "404"
+  ]
 }

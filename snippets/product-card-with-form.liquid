@@ -356,6 +356,7 @@
 						type="submit"
 						{% if is_free_gift %}
 							disabled
+							data-free-gift
 						{% elsif hide_buttons %}
 						{% else %}
 							{% unless product.has_only_default_variant %}

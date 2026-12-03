@@ -1,0 +1,456 @@
+{%- comment -%}
+------------------------------------------------------------------------------
+	Section: Recently viewed
+------------------------------------------------------------------------------
+{%- endcomment -%}
+
+{%- style -%}
+	#shopify-section-{{- section.id -}} {
+		padding-top: {{- section.settings.offset_top_mobile -}}px;
+		padding-bottom: {{- section.settings.offset_bottom_mobile -}}px;
+	}
+
+	@media screen and (min-width: 768px) {
+		#shopify-section-{{- section.id -}} {
+			padding-top: {{- section.settings.offset_top_desktop -}}px;
+			padding-bottom: {{- section.settings.offset_bottom_desktop -}}px;
+		}
+	}
+
+	#shopify-section-{{- section.id -}}:has(.recently-viewed.is-loading),
+	#shopify-section-{{- section.id -}}:has(.recently-viewed.is-hidden) {
+		display: none;
+	}
+
+	#shopify-section-{{ section.id }} .recently-viewed .swiper-wrapper { justify-content: flex-start; }
+	#shopify-section-{{ section.id }} .recently-viewed .swiper-slide { flex: 0 0 auto; width: auto; max-width: none; min-width: 0; }
+	#shopify-section-{{ section.id }} .recently-viewed .product-card { width: 100%; max-width: 100%; min-width: 0; }
+{%- endstyle -%}
+
+{%- assign heading = section.settings.heading -%}
+{%- assign limit = section.settings.products_to_show -%}
+{%- assign container = section.settings.container_width -%}
+
+{%- if container == 'inherit' -%}
+	{%- assign container_width = settings.container_width -%}
+{%- else -%}
+	{%- assign container_width = container -%}
+{%- endif -%}
+
+{%- capture styles -%}
+	--container-width: {{- container_width -}};
+	--recently-viewed-desktop-offset-top: {{- section.settings.offset_top_desktop -}}px;
+	--recently-viewed-desktop-offset-bottom: {{- section.settings.offset_bottom_desktop -}}px;
+	--recently-viewed-mobile-offset-top: {{- section.settings.offset_top_mobile -}}px;
+	--recently-viewed-mobile-offset-bottom: {{- section.settings.offset_bottom_mobile -}}px;
+{%- endcapture -%}
+
+{%- assign pagination_bullet_message = 'general.accessibility.slider.pagination_bullet_message' | t: index: '__INDEX__' -%}
+
+{%- render 'adastra' with '/src/styles/product-card.scss' -%}
+{%- render 'adastra' with '/src/styles/recently-viewed.scss' -%}
+
+<section
+	class="recently-viewed is-loading js-recently-viewed"
+	id="{{- section.id -}}"
+	style="{{- styles -}}"
+	data-limit="{{- limit -}}"
+	data-pagination-bullet-message="{{- pagination_bullet_message | escape -}}"
+	{%- if template.name == 'product' and product.handle != blank -%}
+		data-current-handle="{{- product.handle | escape -}}"
+	{%- endif -%}
+	{%- if heading != blank -%}
+		aria-labelledby="recently-viewed-heading-{{- section.id -}}"
+	{%- endif -%}
+>
+	<div class="recently-viewed__container">
+		{%- if heading != blank -%}
+			<h2 class="h1 recently-viewed__heading" id="recently-viewed-heading-{{- section.id -}}">
+				{{- heading -}}
+			</h2>
+		{%- endif -%}
+
+		<div class="recently-viewed__row-wrapper swiper js-recently-viewed-slider">
+			<div class="recently-viewed__row swiper-wrapper js-recently-viewed-row"></div>
+
+			<div
+				class="recently-viewed__pagination js-recently-viewed-pagination"
+				aria-label="{{- 'general.pagination.label' | t | escape -}}"
+			></div>
+		</div>
+	</div>
+</section>
+
+<script type="module">
+	{%- raw -%}
+	const selectors = {
+		section: ".js-recently-viewed",
+		rowWrapper: ".js-recently-viewed-slider",
+		row: ".js-recently-viewed-row",
+		pagination: ".js-recently-viewed-pagination",
+		productCard: ".js-product-card",
+		slide: ".recently-viewed__col"
+	};
+	const STORAGE_KEY = "rv_section_handles_v2";
+	const cardCache = new Map();
+
+	const RecentlyViewed = () => {
+		const Swiper = window.themeCore.utils.Swiper;
+		const classes = {
+			...window.themeCore.utils.cssClasses
+		};
+
+		function init(sectionId) {
+			const sections = claimSections(sectionId);
+			if (!sections.length) {
+				return;
+			}
+			window.setTimeout(() => {
+				sections.forEach((section) => {
+					renderSection(section);
+				});
+			}, 0);
+		}
+
+		function claimSections(sectionId) {
+			return getSections(sectionId).filter((section) => {
+				if (section.dataset.recentlyViewedState) {
+					return false;
+				}
+				section.dataset.recentlyViewedState = "pending";
+				return true;
+			});
+		}
+
+		function getSections(sectionId) {
+			return [...document.querySelectorAll(selectors.section)].filter((section) => {
+				return !sectionId || section.closest(`#shopify-section-${sectionId}`);
+			});
+		}
+
+		async function renderSection(section) {
+			const row = section.querySelector(selectors.row);
+			const handles = readHandles(section);
+			console.log("[recently-viewed] handles", handles);
+			if (!row) {
+				console.error("[recently-viewed] missing row", selectors.row);
+				return;
+			}
+			if (!handles.length) {
+				console.log("[recently-viewed] cards fetched", 0);
+				conceal(section);
+				return;
+			}
+			let cards = [];
+			try {
+				const results = await Promise.allSettled(handles.map((handle) => getProductCard(handle)));
+				cards = results
+					.filter((result) => result.status === "fulfilled" && result.value)
+					.map((result) => result.value);
+			} catch (error) {
+				console.error(error);
+			}
+			console.log("[recently-viewed] cards fetched", cards.length);
+			if (!cards.length) {
+				conceal(section);
+				return;
+			}
+			row.replaceChildren(...cards.map((card) => wrapCard(card)));
+			reveal(section);
+			try {
+				if (window.themeCore.LazyLoadImages) {
+					window.themeCore.LazyLoadImages.init();
+				}
+				if (window.themeCore.EventBus) {
+					window.themeCore.EventBus.emit("compare-products:init");
+				}
+				initSlider(section);
+			} catch (error) {
+				console.error(error);
+				reveal(section);
+			}
+			section.dataset.recentlyViewedState = "ready";
+		}
+
+		function pathProductHandle() {
+			const match = window.location.pathname.match(/\/products\/([^/?#]+)\/?$/);
+			if (!match) {
+				return "";
+			}
+			try {
+				return decodeURIComponent(match[1]);
+			} catch (error) {
+				return "";
+			}
+		}
+
+		function readHandles(section) {
+			try {
+				const raw = localStorage.getItem(STORAGE_KEY);
+				if (!raw) {
+					return [];
+				}
+				const parsed = JSON.parse(raw);
+				if (!Array.isArray(parsed)) {
+					return [];
+				}
+				const currentHandle = pathProductHandle() || section.dataset.currentHandle;
+				const seen = new Set();
+				let handles = parsed.filter((handle) => {
+					if (typeof handle !== "string" || !handle || handle === currentHandle || seen.has(handle)) {
+						return false;
+					}
+					seen.add(handle);
+					return true;
+				});
+				handles.reverse();
+				const limit = Number(section.dataset.limit);
+				if (limit > 0) {
+					handles = handles.slice(0, limit);
+				}
+				return handles;
+			} catch (error) {
+				console.error(error);
+				return [];
+			}
+		}
+
+		function buildCardUrl(handle) {
+			const rootUrl = window.themeCore.objects.routes.root_url || "/";
+			const normalizedRoot = rootUrl.endsWith("/") ? rootUrl.slice(0, -1) : rootUrl;
+			return `${normalizedRoot}/products/${encodeURIComponent(handle)}?view=card`;
+		}
+
+		async function getProductCard(handle) {
+			if (!cardCache.has(handle)) {
+				cardCache.set(handle, fetchCardHtml(handle));
+			}
+			const html = await cardCache.get(handle);
+			if (!html) {
+				return null;
+			}
+			const container = document.createElement("div");
+			container.innerHTML = html;
+			const card = container.querySelector(selectors.productCard);
+			return card || null;
+		}
+
+		async function fetchCardHtml(handle) {
+			try {
+				const response = await fetch(buildCardUrl(handle), { credentials: "same-origin" });
+				if (!response.ok) {
+					return null;
+				}
+				const html = await response.text();
+				const container = document.createElement("div");
+				container.innerHTML = html;
+				const card = container.querySelector(selectors.productCard);
+				return card ? card.outerHTML : null;
+			} catch (error) {
+				console.error(error);
+				return null;
+			}
+		}
+
+		function wrapCard(card) {
+			const slide = document.createElement("div");
+			slide.className = "recently-viewed__col swiper-slide";
+			slide.appendChild(card);
+			return slide;
+		}
+
+		function reveal(section) {
+			section.classList.remove(classes.loading);
+			section.classList.remove(classes.hidden);
+			void section.offsetWidth;
+		}
+
+		function conceal(section) {
+			section.classList.add(classes.hidden);
+			section.classList.add(classes.loading);
+			section.dataset.recentlyViewedState = "empty";
+		}
+
+		function initSlider(section) {
+			reveal(section);
+			const slider = section.querySelector(selectors.rowWrapper);
+			const pagination = section.querySelector(selectors.pagination);
+			if (!slider || !pagination || typeof Swiper !== "function") {
+				console.error("[recently-viewed] slider was not initialized", {
+					slider: Boolean(slider),
+					pagination: Boolean(pagination)
+				});
+				return;
+			}
+			const slidesLength = slider.querySelectorAll(selectors.slide).length;
+			if (!slidesLength) {
+				return;
+			}
+			if (slider.swiper) {
+				slider.swiper.update();
+				reveal(section);
+				return;
+			}
+			const bulletMessage = section.dataset.paginationBulletMessage || "";
+			const paginationBulletMessage = bulletMessage.includes("__INDEX__")
+				? bulletMessage.replaceAll("__INDEX__", "{{index}}")
+				: bulletMessage;
+			const options = {
+				grabCursor: true,
+				watchOverflow: true,
+				slidesPerView: 1.25,
+				spaceBetween: 16,
+				breakpoints: {
+					768: {
+						slidesPerView: 3,
+						spaceBetween: 16
+					},
+					1200: {
+						slidesPerView: 4,
+						spaceBetween: 16
+					}
+				},
+				pagination: {
+					el: pagination,
+					clickable: true,
+					bulletElement: "button",
+					dynamicBullets: slidesLength > 6
+				},
+				on: {
+					init() {
+						section.classList.remove(classes.loading);
+						section.classList.remove(classes.hidden);
+					}
+				}
+			};
+			if (paginationBulletMessage) {
+				options.a11y = {
+					paginationBulletMessage
+				};
+			}
+			try {
+				const swiper = new Swiper(slider, options);
+				swiper.update();
+			} catch (error) {
+				console.error(error);
+				reveal(section);
+			}
+		}
+
+		return Object.freeze({
+			init
+		});
+	};
+
+	const action = () => {
+		if (window.themeCore.RecentlyViewed) {
+			return;
+		}
+		window.themeCore.RecentlyViewed = RecentlyViewed();
+		window.themeCore.utils.register(window.themeCore.RecentlyViewed, "recently-viewed");
+	};
+
+	if (window.themeCore && window.themeCore.loaded) {
+		action();
+	} else {
+		document.addEventListener("theme:all:loaded", action, { once: true });
+	}
+	{%- endraw -%}
+</script>
+
+{%- schema -%}
+{
+	"name": "Recently viewed",
+	"settings": [
+		{
+			"type": "text",
+			"id": "heading",
+			"label": "Heading",
+			"default": "Recently viewed"
+		},
+		{
+			"type": "range",
+			"id": "products_to_show",
+			"min": 2,
+			"max": 10,
+			"step": 1,
+			"default": 4,
+			"label": "Products to show"
+		},
+		{
+			"type": "header",
+			"content": "Layout"
+		},
+		{
+			"type": "select",
+			"id": "container_width",
+			"label": "Container width",
+			"options": [
+				{
+					"value": "1432px",
+					"label": "Default - 1400px"
+				},
+				{
+					"value": "1952px",
+					"label": "Large - 1920px"
+				},
+				{
+					"value": "100%",
+					"label": "Full width"
+				},
+				{
+					"value": "inherit",
+					"label": "Inherit of general setting"
+				}
+			],
+			"default": "inherit",
+			"info": "if you select 'Inherit of general setting', then container width will be used from the Theme settings/Layout"
+		},
+		{
+			"type": "range",
+			"id": "offset_top_desktop",
+			"min": 0,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"label": "Desktop offset top",
+			"default": 40
+		},
+		{
+			"type": "range",
+			"id": "offset_bottom_desktop",
+			"min": 0,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"label": "Desktop offset bottom",
+			"default": 40
+		},
+		{
+			"type": "range",
+			"id": "offset_top_mobile",
+			"min": 0,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"label": "Mobile offset top",
+			"default": 25
+		},
+		{
+			"type": "range",
+			"id": "offset_bottom_mobile",
+			"min": 0,
+			"max": 100,
+			"step": 1,
+			"unit": "px",
+			"label": "Mobile offset bottom",
+			"default": 25
+		}
+	],
+	"presets": [
+		{
+			"name": "Recently viewed"
+		}
+	]
+}
+{%- endschema -%}

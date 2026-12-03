@@ -116,7 +116,7 @@
 {% elsif path == "/src/scripts/section-featured-product.js" or path == "../scripts/section-featured-product.js" %}
   <link rel="modulepreload" href="{{ 'section-featured-product.build.min.js' | asset_url }}" as="script" crossorigin="anonymous">
   <script src="{{ 'section-featured-product.build.min.js' | asset_url }}" type="module" crossorigin="anonymous"></script>
-  <link rel="modulepreload" href="{{ 'product-5556b013.js' | asset_url }}" as="script" crossorigin="anonymous">
+  <link rel="modulepreload" href="{{ 'product-5556b014.js' | asset_url }}" as="script" crossorigin="anonymous">
   <link rel="modulepreload" href="{{ 'disableTabulationOnNotActiveSlidesWithModel-5413c83c.js' | asset_url }}" as="script" crossorigin="anonymous">
 {% elsif path == "/src/scripts/section-featured-products.js" or path == "../scripts/section-featured-products.js" %}
   <link rel="modulepreload" href="{{ 'section-featured-products.build.min.js' | asset_url }}" as="script" crossorigin="anonymous">
@@ -163,7 +163,7 @@
 {% elsif path == "/src/scripts/section-product.js" or path == "../scripts/section-product.js" %}
   <link rel="modulepreload" href="{{ 'section-product.build.min.js' | asset_url }}" as="script" crossorigin="anonymous">
   <script src="{{ 'section-product.build.min.js' | asset_url }}" type="module" crossorigin="anonymous"></script>
-  <link rel="modulepreload" href="{{ 'product-5556b013.js' | asset_url }}" as="script" crossorigin="anonymous">
+  <link rel="modulepreload" href="{{ 'product-5556b014.js' | asset_url }}" as="script" crossorigin="anonymous">
   <link rel="modulepreload" href="{{ 'disableTabulationOnNotActiveSlidesWithModel-5413c83c.js' | asset_url }}" as="script" crossorigin="anonymous">
 {% elsif path == "/src/scripts/section-products-bundle.js" or path == "../scripts/section-products-bundle.js" %}
   <link rel="modulepreload" href="{{ 'section-products-bundle.build.min.js' | asset_url }}" as="script" crossorigin="anonymous">
@@ -475,13 +475,13 @@
   <link rel="modulepreload" href="{{ 'wishlist-header.js' | asset_url }}" as="script" crossorigin="anonymous">
   <script src="{{ 'wishlist-header.js' | asset_url }}" type="module" crossorigin="anonymous"></script>
 
-{% elsif path == "/src/scripts/component-predictive-search.js" or path == "../scripts/component-predictive-search.js" %}
-  <link rel="modulepreload" href="{{ 'component-predictive-search.build.js' | asset_url }}" as="script" crossorigin="anonymous">
-  <script src="{{ 'component-predictive-search.build.js' | asset_url }}" type="module" crossorigin="anonymous"></script>
-
 {% elsif path == "/src/scripts/wishlist-page.js" or path == "../scripts/wishlist-page.js" %}
   <link rel="modulepreload" href="{{ 'wishlist-page.js' | asset_url }}" as="script" crossorigin="anonymous">
   <script src="{{ 'wishlist-page.js' | asset_url }}" type="module" crossorigin="anonymous"></script>
+
+{% elsif path == "/src/scripts/component-predictive-search.js" or path == "../scripts/component-predictive-search.js" %}
+  <link rel="modulepreload" href="{{ 'component-predictive-search.build.js' | asset_url }}" as="script" crossorigin="anonymous">
+  <script src="{{ 'component-predictive-search.build.js' | asset_url }}" type="module" crossorigin="anonymous"></script>
 
 {% elsif path == "/src/scripts/product-card.js" or path == "../scripts/product-card.js" %}
   <link rel="modulepreload" href="{{ 'product-card.js' | asset_url }}" as="script" crossorigin="anonymous">
@@ -509,5 +509,12 @@
 
 {% elsif path == "/src/styles/geo-location-popup.css" or path == "../styles/geo-location-popup.css" %}
   {{ 'geo-location-popup.css' | asset_url | stylesheet_tag: preload: preload }}
- 
+
+{% elsif path == "/src/scripts/section-recently-viewed.js" or path == "../scripts/section-recently-viewed.js" %}
+  <link rel="modulepreload" href="{{ 'section-recently-viewed.build.js' | asset_url }}" as="script" crossorigin="anonymous">
+  <script src="{{ 'section-recently-viewed.build.js' | asset_url }}" type="module" crossorigin="anonymous"></script>
+
+{% elsif path == "/src/styles/recently-viewed.scss" or path == "../styles/recently-viewed.scss" %}
+  {{ 'recently-viewed.build.css' | asset_url | stylesheet_tag: preload: preload }}
+
 {% endif %}

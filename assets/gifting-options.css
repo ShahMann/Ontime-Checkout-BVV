@@ -1,0 +1,187 @@
+/*
+  Section: Gifting options (sections/gifting-options.liquid)
+
+  Per-section values are injected by the section as CSS variables on #sbr-{{ section.id }}:
+  --sbr-bg, --sbr-text, --sbr-tile-bg, --sbr-radius, --sbr-cols, --sbr-cols-mobile,
+  --sbr-ratio, --sbr-container, --sbr-pt, --sbr-pb
+*/
+
+.sbr {
+  padding-top: var(--sbr-pt, 36px);
+  padding-bottom: var(--sbr-pb, 36px);
+  background: var(--sbr-bg);
+  color: var(--sbr-text);
+}
+
+.sbr__inner {
+  max-width: var(--sbr-container, 1432px);
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+@media (min-width: 750px) {
+  .sbr__inner { padding: 0 24px; }
+}
+
+/* ---------- Heading ---------- */
+
+.sbr__heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+@media (min-width: 750px) {
+  .sbr__heading { gap: 24px; margin-bottom: 28px; }
+}
+
+.sbr__line {
+  flex: 1 1 0;
+  min-width: 16px;
+  max-width: 240px;
+  height: 1px;
+  background: currentColor;
+  opacity: .35;
+}
+
+.sbr__title {
+  flex: 0 1 auto;
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(22px, 3vw, 34px);
+  letter-spacing: .02em;
+  text-align: center;
+}
+
+/* ---------- Grid ----------
+  Flex instead of grid so incomplete rows are centered.
+  Every tile keeps the width of one "column", so 1, 2, 3 or 4 blocks
+  sit in the middle at the same size a full row would have.
+  --sbr-active-cols is swapped per breakpoint.
+*/
+
+.sbr__grid {
+  --sbr-gap: 12px;
+  --sbr-active-cols: var(--sbr-cols-mobile);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--sbr-gap);
+}
+
+@media (min-width: 750px) {
+  .sbr__grid {
+    --sbr-gap: 16px;
+    /* tablet: never more than 3 across so tiles stay readable */
+    --sbr-active-cols: min(var(--sbr-cols), 3);
+  }
+}
+
+@media (min-width: 990px) {
+  .sbr__grid {
+    --sbr-gap: 20px;
+    --sbr-active-cols: var(--sbr-cols);
+  }
+}
+
+/* ---------- Tile ---------- */
+
+.sbr__tile {
+  --sbr-tile-width: calc((100% - (var(--sbr-active-cols) - 1) * var(--sbr-gap)) / var(--sbr-active-cols));
+  position: relative;
+  display: block;
+  overflow: hidden;
+  flex: 0 0 var(--sbr-tile-width);
+  max-width: var(--sbr-tile-width);
+  border-radius: var(--sbr-radius);
+  background: var(--sbr-tile-bg);
+  color: inherit;
+  text-decoration: none;
+}
+
+.sbr__tile:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.sbr__media {
+  aspect-ratio: var(--sbr-ratio);
+  overflow: hidden;
+}
+
+.sbr__media img,
+.sbr__placeholder {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+/* soft fade so the label stays readable over any image */
+.sbr__tile::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 45%;
+  background: linear-gradient(to top, var(--sbr-tile-bg) 8%, transparent);
+  pointer-events: none;
+}
+
+/* ---------- Label ---------- */
+
+.sbr__label {
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+}
+
+@media (min-width: 990px) {
+  .sbr__label { padding: 14px 16px; }
+}
+
+.sbr__name {
+  min-width: 0;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(14px, 1.6vw, 22px);
+}
+
+.sbr__arrow {
+  display: none;
+  place-items: center;
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--sbr-text);
+  transition: transform .25s ease;
+}
+
+@media (min-width: 990px) {
+  .sbr__arrow { width: 34px; height: 34px; }
+}
+
+/* hover effects only where hover exists (avoids sticky hover on touch) */
+@media (hover: hover) {
+  .sbr__tile:hover .sbr__media img { transform: scale(1.04); }
+  .sbr__tile:hover .sbr__arrow { transform: translateX(3px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sbr__media img,
+  .sbr__arrow { transition: none; }
+}

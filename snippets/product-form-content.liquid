@@ -189,7 +189,7 @@
 {% endif %}
 
 {% if settings.hide_store_credit_for_web %}
-  <input type="hidden" name="properties[__cart_type]" value="web">
+  <input type="hidden" name="properties[__cart_type]" value="web" />
 {% endif %}
 
 <button
@@ -208,6 +208,7 @@
   {% endunless %}
   {% if is_free_gift %}
     disabled
+    data-free-gift
   {% endif %}
   {% if product.template_suffix == 'pre-order' %}
     data-preorder
@@ -241,7 +242,7 @@
     data-price="{{ product.price | money_without_currency }}"
     data-compared-at-price="{% if product.compare_at_price > 0 %}{{ product.compare_at_price |  money_without_currency }}{% else %} {{ 0.00 }}{% endif %}"
     data-discount-price="{%- capture discount -%}{% if product.compare_at_price > 0 %}{{ product.compare_at_price |  minus: product.price }}{% else %} {{ 0.00 }}{% endif %}{%- endcapture -%}{{ discount | money_without_currency }}"
-    data-variant-count="{{ product.variants.size }}"
+    data-variant-count= "{{ product.variants.size }}"
     data-image="{{- "https:" -}}{{- product.featured_image | img_url: 'master' -}}"
     data-size="{{ product.metafields.custom.size.value }}"
     data-color="{{ product.metafields.custom.color.value }}"
@@ -276,7 +277,7 @@
         </script>
       </button>
     {% endif %}
-    {% if block.settings.show_price_drop %}
+    {% unless product.selected_or_first_available_variant.compare_at_price and product.selected_or_first_available_variant.compare_at_price > product.selected_or_first_available_variant.price %}
       <button
         id="priceDropBtn"
         class="button button--block button--primary alert-button"
@@ -306,12 +307,12 @@
           }
         </script>
       </button>
-    {% endif %}
+    {% endunless %}
     <message-wrapper></message-wrapper>
   </alert-modal-buttons>
 {%- endif -%}
 
-{% if block.settings.show_additional_buttons %}
+{% if block.settings.show_additional_buttons and is_free_gift == false %}
   <div class="product-add-to-cart__additional-buttons">
     {{- form | payment_button -}}
   </div>

@@ -1,0 +1,72 @@
+{%- comment -%}
+	Saves the current product handle for the Recently viewed section.
+	Rendered once from layout/theme.liquid so it runs on product pages even when
+	the section is not on the page.
+{%- endcomment -%}
+
+{%- if template.name == 'product' -%}
+	<script>
+		(function () {
+			if (window.themeRecentlyViewedTracker) {
+				return;
+			}
+
+			window.themeRecentlyViewedTracker = true;
+
+			var storageKey = "rv_section_handles_v2";
+			var maxItems = 20;
+
+			function handleFromPath() {
+				var match = window.location.pathname.match(/\/products\/([^/?#]+)\/?$/);
+				if (!match) {
+					return "";
+				}
+				try {
+					return decodeURIComponent(match[1]);
+				} catch (error) {
+					return "";
+				}
+			}
+
+			function save() {
+				try {
+					var handle = handleFromPath();
+					if (!handle) {
+						return;
+					}
+
+					var raw = localStorage.getItem(storageKey);
+					var handles = [];
+
+					if (raw) {
+						var parsed = JSON.parse(raw);
+						if (Array.isArray(parsed)) {
+							handles = parsed.filter(function (item) {
+								return typeof item === "string" && item;
+							});
+						}
+					}
+
+					handles = handles.filter(function (item) {
+						return item !== handle;
+					});
+					handles.push(handle);
+
+					if (handles.length > maxItems) {
+						handles = handles.slice(handles.length - maxItems);
+					}
+
+					localStorage.setItem(storageKey, JSON.stringify(handles));
+				} catch (error) {}
+			}
+
+			if (window.themeCore && window.themeCore.loaded) {
+				save();
+			} else {
+				document.addEventListener("theme:all:loaded", save, { once: true });
+			}
+
+			document.addEventListener("theme:customizer:loaded", save);
+		})();
+	</script>
+{%- endif -%}
